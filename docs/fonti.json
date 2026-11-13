@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-10-30T04:54:53",
+  "generato_il": "2026-11-13T08:00:10",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 14,
-      "totale": 67,
+      "attivi": 11,
+      "totale": 77,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -86,8 +86,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 24,
-      "totale": 83,
+      "attivi": 28,
+      "totale": 96,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
     },
@@ -248,8 +248,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 13,
-      "totale": 45,
+      "attivi": 17,
+      "totale": 54,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
     },
@@ -294,7 +294,7 @@
       "tipo": "Comune",
       "comune": "Altavilla Monferrato",
       "attivi": 0,
-      "totale": 8,
+      "totale": 9,
       "url": "https://comune.altavillamonferrato.al.it/Eventi",
       "numero": 33
     },
@@ -536,7 +536,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://www.comune.asti.it/vivere-comune/eventi",
       "numero": 60
@@ -626,8 +626,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 5,
-      "totale": 70,
+      "attivi": 4,
+      "totale": 80,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1221,7 +1221,7 @@
       "tipo": "Comune",
       "comune": "Bergeggi",
       "attivi": 1,
-      "totale": 1,
+      "totale": 2,
       "url": "https://comune.bergeggi.sv.it/vivere-il-comune/eventi/",
       "numero": 136
     },
@@ -1472,7 +1472,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Borgomasino",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://comune.borgomasino.to.it/it-it/vivere-il-comune/eventi",
       "numero": 164
@@ -1554,7 +1554,7 @@
       "tipo": "Comune",
       "comune": "Bosco Marengo",
       "attivi": 1,
-      "totale": 8,
+      "totale": 10,
       "url": "https://comune.boscomarengo.al.it/it-it/vivere-il-comune/eventi",
       "numero": 173
     },
@@ -1634,8 +1634,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 56,
-      "totale": 87,
+      "attivi": 54,
+      "totale": 99,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
     },
@@ -1652,8 +1652,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Brandizzo",
-      "attivi": 5,
-      "totale": 17,
+      "attivi": 7,
+      "totale": 21,
       "url": "https://comune.brandizzo.to.it/it-it/vivere-il-comune/eventi",
       "numero": 184
     },
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 8,
-      "totale": 48,
+      "attivi": 4,
+      "totale": 55,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -2003,8 +2003,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Calosso",
-      "attivi": 2,
-      "totale": 22,
+      "attivi": 1,
+      "totale": 23,
       "url": "https://comune.calosso.at.it/Eventi",
       "numero": 223
     },
@@ -2039,8 +2039,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Caluso",
-      "attivi": 2,
-      "totale": 15,
+      "attivi": 5,
+      "totale": 21,
       "url": "https://comune.caluso.to.it/vivere-il-comune/eventi/",
       "numero": 227
     },
@@ -2102,8 +2102,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cambiano",
-      "attivi": 5,
-      "totale": 23,
+      "attivi": 6,
+      "totale": 29,
       "url": "https://comune.cambiano.to.it/vivere-il-comune/eventi/",
       "numero": 234
     },
@@ -2399,7 +2399,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Canelli",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 5,
       "url": "https://comune.canelli.at.it/it/events",
       "numero": 267
@@ -2498,8 +2498,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Capriglio",
-      "attivi": 0,
-      "totale": 1,
+      "attivi": 2,
+      "totale": 3,
       "url": "https://comune.capriglio.at.it/Eventi",
       "numero": 278
     },
@@ -2670,7 +2670,7 @@
       "tipo": "Comune",
       "comune": "Carignano",
       "attivi": 5,
-      "totale": 41,
+      "totale": 43,
       "url": "https://comune.carignano.to.it/Eventi",
       "numero": 297
     },
@@ -2697,7 +2697,7 @@
       "tipo": "Comune",
       "comune": "Carmagnola",
       "attivi": 4,
-      "totale": 13,
+      "totale": 14,
       "url": "https://comune.carmagnola.to.it/pagina133703_eventi.html",
       "numero": 300
     },
@@ -2741,8 +2741,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carrù",
-      "attivi": 0,
-      "totale": 4,
+      "attivi": 1,
+      "totale": 5,
       "url": "https://comune.carru.cn.it/Eventi",
       "numero": 305
     },
@@ -2841,7 +2841,7 @@
       "tipo": "Comune",
       "comune": "Casal Cermelli",
       "attivi": 2,
-      "totale": 36,
+      "totale": 37,
       "url": "https://comune.casalcermelli.al.it/Eventi",
       "numero": 316
     },
@@ -2903,8 +2903,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 4,
-      "totale": 24,
+      "attivi": 5,
+      "totale": 30,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -2984,8 +2984,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casalino",
-      "attivi": 0,
-      "totale": 5,
+      "attivi": 1,
+      "totale": 6,
       "url": "https://comune.casalino.no.it/it-it/vivere-il-comune/eventi",
       "numero": 332
     },
@@ -3227,7 +3227,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagneto Po",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 11,
       "url": "https://comune.castagnetopo.to.it/Eventi",
       "numero": 359
@@ -3335,8 +3335,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 53,
-      "totale": 62,
+      "attivi": 48,
+      "totale": 63,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
     },
@@ -3398,8 +3398,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castell'Alfero",
-      "attivi": 2,
-      "totale": 12,
+      "attivi": 1,
+      "totale": 13,
       "url": "https://comune.castellalfero.at.it/en/news/spettacoli-di-fine-anno-scolastico-scuola-primaria-e-scuola-secondaria",
       "numero": 378
     },
@@ -3444,7 +3444,7 @@
       "tipo": "Comune",
       "comune": "Castellazzo Bormida",
       "attivi": 3,
-      "totale": 12,
+      "totale": 15,
       "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi",
       "numero": 383
     },
@@ -3588,7 +3588,7 @@
       "tipo": "Comune",
       "comune": "Castelletto d'Erro",
       "attivi": 1,
-      "totale": 2,
+      "totale": 3,
       "url": "https://comune.castellettoderro.al.it/Eventi",
       "numero": 399
     },
@@ -3903,7 +3903,7 @@
       "tipo": "Comune",
       "comune": "Castiglione Torinese",
       "attivi": 4,
-      "totale": 32,
+      "totale": 36,
       "url": "https://comune.castiglionetorinese.to.it/Eventi",
       "numero": 434
     },
@@ -4029,7 +4029,7 @@
       "tipo": "Comune",
       "comune": "Cella Monte",
       "attivi": 0,
-      "totale": 0,
+      "totale": 1,
       "url": "https://www.comune.cellamonte.al.it/",
       "numero": 448
     },
@@ -4182,7 +4182,7 @@
       "tipo": "Comune",
       "comune": "Centallo",
       "attivi": 0,
-      "totale": 6,
+      "totale": 7,
       "url": "https://comune.centallo.cn.it/Eventi",
       "numero": 465
     },
@@ -4406,8 +4406,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cervere",
-      "attivi": 0,
-      "totale": 2,
+      "attivi": 1,
+      "totale": 3,
       "url": "https://comune.cervere.cn.it/Eventi",
       "numero": 490
     },
@@ -4434,7 +4434,7 @@
       "tipo": "Comune",
       "comune": "Cessole",
       "attivi": 1,
-      "totale": 15,
+      "totale": 16,
       "url": "https://comune.cessole.at.it/Eventi",
       "numero": 493
     },
@@ -4550,7 +4550,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Chieri",
-      "attivi": 11,
+      "attivi": 7,
       "totale": 59,
       "url": "https://comune.chieri.to.it/it/events",
       "numero": 506
@@ -4622,7 +4622,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Chivasso",
-      "attivi": 15,
+      "attivi": 11,
       "totale": 55,
       "url": "https://www.comune.chivasso.to.it/it/events",
       "numero": 514
@@ -4650,7 +4650,7 @@
       "tipo": "Comune",
       "comune": "Cigliano",
       "attivi": 1,
-      "totale": 34,
+      "totale": 35,
       "url": "https://cigliano.net/Eventi",
       "numero": 517
     },
@@ -4721,8 +4721,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cinzano",
-      "attivi": 0,
-      "totale": 1,
+      "attivi": 1,
+      "totale": 2,
       "url": "https://comune.cinzano.to.it/Eventi",
       "numero": 525
     },
@@ -4865,8 +4865,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Collegno",
-      "attivi": 5,
-      "totale": 9,
+      "attivi": 9,
+      "totale": 13,
       "url": "https://www.comune.collegno.to.it/vivere-il-comune/eventi/",
       "numero": 541
     },
@@ -5234,7 +5234,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Costigliole d'Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://www.comune.costigliole.at.it/",
       "numero": 582
@@ -5279,8 +5279,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cremolino",
-      "attivi": 0,
-      "totale": 2,
+      "attivi": 1,
+      "totale": 3,
       "url": "https://comune.cremolino.al.it/Eventi",
       "numero": 587
     },
@@ -5315,8 +5315,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Crescentino",
-      "attivi": 5,
-      "totale": 9,
+      "attivi": 2,
+      "totale": 13,
       "url": "https://comune.crescentino.vc.it/Eventi",
       "numero": 591
     },
@@ -5369,8 +5369,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 6,
-      "totale": 19,
+      "attivi": 5,
+      "totale": 20,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -5576,7 +5576,7 @@
       "fonte": "facebook",
       "tipo": "Comune",
       "comune": "Druento",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 12,
       "url": "https://www.facebook.com/comunedidruento",
       "numero": 620
@@ -5586,7 +5586,7 @@
       "tipo": "Comune",
       "comune": "Druento",
       "attivi": 5,
-      "totale": 57,
+      "totale": 59,
       "url": "https://comune.druento.to.it/Eventi",
       "numero": 621
     },
@@ -5639,7 +5639,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Envie",
-      "attivi": 11,
+      "attivi": 9,
       "totale": 22,
       "url": "https://www.comune.envie.cn.it/",
       "numero": 627
@@ -5828,8 +5828,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Fontanile",
-      "attivi": 0,
-      "totale": 13,
+      "attivi": 4,
+      "totale": 18,
       "url": "https://comune.fontanile.at.it/Eventi",
       "numero": 648
     },
@@ -5864,8 +5864,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Fossano",
-      "attivi": 6,
-      "totale": 14,
+      "attivi": 7,
+      "totale": 17,
       "url": "https://comune.fossano.cn.it/vivere-il-comune/eventi/",
       "numero": 652
     },
@@ -5883,7 +5883,7 @@
       "tipo": "Comune",
       "comune": "Frabosa Soprana",
       "attivi": 0,
-      "totale": 2,
+      "totale": 3,
       "url": "https://comune.frabosasoprana.cn.it/Eventi",
       "numero": 654
     },
@@ -5963,7 +5963,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Francavilla Bisio",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 24,
       "url": "https://comune.francavillabisio.al.it/Eventi",
       "numero": 663
@@ -6261,7 +6261,7 @@
       "tipo": "Comune",
       "comune": "Garessio",
       "attivi": 2,
-      "totale": 9,
+      "totale": 10,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -6323,8 +6323,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 3,
-      "totale": 15,
+      "attivi": 4,
+      "totale": 18,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
     },
@@ -6368,7 +6368,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Giarole",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 15,
       "url": "https://comune.giarole.al.it/Eventi",
       "numero": 708
@@ -6413,8 +6413,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Godiasco Salice Terme",
-      "attivi": 1,
-      "totale": 60,
+      "attivi": 2,
+      "totale": 64,
       "url": "https://comune.godiascosaliceterme.pv.it/Eventi",
       "numero": 713
     },
@@ -6935,7 +6935,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Lauriano",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 6,
       "url": "https://www.comune.lauriano.to.it/",
       "numero": 771
@@ -7061,7 +7061,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Livorno Ferraris",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 3,
       "url": "https://www.comune.livornoferraris.vc.it/it-it/vivere-il-comune/eventi",
       "numero": 785
@@ -7215,7 +7215,7 @@
       "tipo": "Comune",
       "comune": "Maglione",
       "attivi": 0,
-      "totale": 1,
+      "totale": 3,
       "url": "https://comune.maglione.to.it/it-it/vivere-il-comune/eventi",
       "numero": 802
     },
@@ -7394,8 +7394,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Marentino",
-      "attivi": 0,
-      "totale": 2,
+      "attivi": 1,
+      "totale": 3,
       "url": "https://comune.marentino.to.it/Eventi",
       "numero": 822
     },
@@ -8088,7 +8088,7 @@
       "tipo": "Comune",
       "comune": "Monale",
       "attivi": 1,
-      "totale": 26,
+      "totale": 27,
       "url": "https://comune.monale.at.it/Eventi",
       "numero": 899
     },
@@ -8852,7 +8852,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Montegrosso d'Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://comune.montegrossodasti.at.it/Eventi",
       "numero": 984
@@ -9357,7 +9357,7 @@
       "tipo": "Comune",
       "comune": "Narzole",
       "attivi": 2,
-      "totale": 13,
+      "totale": 15,
       "url": "https://www.comune.narzole.cn.it/Eventi",
       "numero": 1040
     },
@@ -9446,8 +9446,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Nichelino",
-      "attivi": 7,
-      "totale": 13,
+      "attivi": 8,
+      "totale": 17,
       "url": "https://comune.nichelino.to.it/vivere-il-comune/eventi/",
       "numero": 1050
     },
@@ -9608,7 +9608,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "None",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 58,
       "url": "https://comune.none.to.it/Eventi",
       "numero": 1068
@@ -9635,8 +9635,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novello",
-      "attivi": 0,
-      "totale": 30,
+      "attivi": 2,
+      "totale": 32,
       "url": "https://comune.novello.cn.it/Eventi",
       "numero": 1071
     },
@@ -9653,7 +9653,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novi Ligure",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 14,
       "url": "https://comune.noviligure.al.it/it/events",
       "numero": 1073
@@ -9690,7 +9690,7 @@
       "tipo": "Comune",
       "comune": "Occimiano",
       "attivi": 0,
-      "totale": 28,
+      "totale": 29,
       "url": "https://comune.occimiano.al.it/Eventi",
       "numero": 1077
     },
@@ -10157,7 +10157,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Paroldo",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 8,
       "url": "https://comune.paroldo.cn.it/Eventi",
       "numero": 1129
@@ -10193,7 +10193,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pasturana",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 5,
       "url": "https://comune.pasturana.al.it/vivere-il-comune/eventi/",
       "numero": 1133
@@ -10391,8 +10391,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 23,
-      "totale": 91,
+      "attivi": 39,
+      "totale": 120,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
     },
@@ -10535,8 +10535,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 2,
-      "totale": 18,
+      "attivi": 3,
+      "totale": 23,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
     },
@@ -10553,7 +10553,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino d'Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 7,
       "url": "https://comune.pinodasti.at.it/Eventi",
       "numero": 1173
@@ -10571,8 +10571,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Piobesi Torinese",
-      "attivi": 0,
-      "totale": 11,
+      "attivi": 2,
+      "totale": 13,
       "url": "https://comune.piobesi.to.it/Eventi",
       "numero": 1175
     },
@@ -10841,7 +10841,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pontestura",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://comune.pontestura.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1205
@@ -11075,8 +11075,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Predosa",
-      "attivi": 3,
-      "totale": 6,
+      "attivi": 4,
+      "totale": 9,
       "url": "https://comune.predosa.al.it/vivere-il-comune/eventi/",
       "numero": 1231
     },
@@ -11193,7 +11193,7 @@
       "tipo": "Comune",
       "comune": "Quargnento",
       "attivi": 0,
-      "totale": 3,
+      "totale": 5,
       "url": "https://comune.quargnento.al.it/it/events",
       "numero": 1244
     },
@@ -11300,7 +11300,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Reano",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 7,
       "url": "https://comune.reano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1256
@@ -11616,7 +11616,7 @@
       "tipo": "Comune",
       "comune": "Rivoli",
       "attivi": 0,
-      "totale": 3,
+      "totale": 4,
       "url": "https://www.comune.rivoli.to.it/Vivere-il-comune/Eventi",
       "numero": 1291
     },
@@ -11795,7 +11795,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Rocca de' Baldi",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 17,
       "url": "https://comune.roccadebaldi.cn.it/Eventi",
       "numero": 1311
@@ -12317,8 +12317,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Saliceto",
-      "attivi": 3,
-      "totale": 14,
+      "attivi": 2,
+      "totale": 15,
       "url": "https://comune.saliceto.cn.it/Eventi",
       "numero": 1369
     },
@@ -12452,8 +12452,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Benigno Canavese",
-      "attivi": 4,
-      "totale": 6,
+      "attivi": 5,
+      "totale": 9,
       "url": "https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/",
       "numero": 1384
     },
@@ -12551,8 +12551,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Giorgio Monferrato",
-      "attivi": 1,
-      "totale": 49,
+      "attivi": 2,
+      "totale": 52,
       "url": "https://comune.sangiorgiomonferrato.al.it/Eventi",
       "numero": 1395
     },
@@ -12651,7 +12651,7 @@
       "tipo": "Comune",
       "comune": "San Mauro Torinese",
       "attivi": 0,
-      "totale": 8,
+      "totale": 9,
       "url": "https://comune.sanmaurotorinese.to.it/vivere-il-comune/eventi/",
       "numero": 1406
     },
@@ -12678,7 +12678,7 @@
       "tipo": "Comune",
       "comune": "San Michele Mondovì",
       "attivi": 0,
-      "totale": 2,
+      "totale": 3,
       "url": "https://comune.sanmichelemondovi.cn.it/Eventi",
       "numero": 1409
     },
@@ -12722,8 +12722,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Raffaele Cimena",
-      "attivi": 1,
-      "totale": 74,
+      "attivi": 2,
+      "totale": 78,
       "url": "https://comune.sanraffaelecimena.to.it/Eventi",
       "numero": 1414
     },
@@ -12830,8 +12830,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sanfrè",
-      "attivi": 0,
-      "totale": 0,
+      "attivi": 2,
+      "totale": 2,
       "url": "https://comune.sanfre.cn.it/Eventi",
       "numero": 1426
     },
@@ -12884,7 +12884,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sannazzaro de' Burgondi",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 9,
       "url": "https://www.comune.sannazzarodeburgondi.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1432
@@ -12965,8 +12965,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Santena",
-      "attivi": 0,
-      "totale": 16,
+      "attivi": 2,
+      "totale": 18,
       "url": "https://comune.santena.to.it/Eventi",
       "numero": 1441
     },
@@ -13181,7 +13181,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sciolze",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://www.comune.sciolze.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1465
@@ -13326,7 +13326,7 @@
       "tipo": "Comune",
       "comune": "Serravalle Scrivia",
       "attivi": 0,
-      "totale": 7,
+      "totale": 8,
       "url": "https://comune.serravalle-scrivia.al.it/vivere-il-comune/eventi/",
       "numero": 1481
     },
@@ -13415,7 +13415,7 @@
       "fonte": "facebook",
       "tipo": "Comune",
       "comune": "Settimo Torinese",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 8,
       "url": "https://www.facebook.com/comunedisettimotorinese",
       "numero": 1491
@@ -13496,7 +13496,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Silvano Pietra",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://comune.silvanopietra.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1500
@@ -13578,7 +13578,7 @@
       "tipo": "Comune",
       "comune": "Solero",
       "attivi": 0,
-      "totale": 2,
+      "totale": 3,
       "url": "https://comune.solero.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1509
     },
@@ -13838,7 +13838,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Suardi",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://comune.suardi.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1538
@@ -13866,7 +13866,7 @@
       "tipo": "Comune",
       "comune": "Tarantasca",
       "attivi": 1,
-      "totale": 53,
+      "totale": 54,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
     },
@@ -14072,7 +14072,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Torino",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 6,
       "url": "https://www.comune.torino.it/vivere-comune/eventi",
       "numero": 1564
@@ -14099,7 +14099,7 @@
       "fonte": "facebook",
       "tipo": "Teatro",
       "comune": "Torino",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://www.facebook.com/teatrostabileditorino/",
       "numero": 1567
@@ -14108,7 +14108,7 @@
       "fonte": "facebook",
       "tipo": "Teatro",
       "comune": "Torino",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://www.facebook.com/teatrostabileditorino/",
       "numero": 1568
@@ -14117,7 +14117,7 @@
       "fonte": "facebook",
       "tipo": "Teatro",
       "comune": "Torino",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 3,
       "url": "https://www.facebook.com/tpeteatroastra/",
       "numero": 1569
@@ -14171,7 +14171,7 @@
       "fonte": "web",
       "tipo": "Teatro",
       "comune": "Torino",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 9,
       "url": "https://www.teatroregio.torino.it/",
       "numero": 1575
@@ -14234,8 +14234,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Torre Mondovì",
-      "attivi": 0,
-      "totale": 7,
+      "attivi": 1,
+      "totale": 9,
       "url": "https://comune.torremondovi.cn.it/Eventi",
       "numero": 1582
     },
@@ -14315,7 +14315,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trana",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 47,
       "url": "https://comune.trana.to.it/Eventi",
       "numero": 1591
@@ -14441,8 +14441,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trino",
-      "attivi": 7,
-      "totale": 74,
+      "attivi": 6,
+      "totale": 75,
       "url": "https://comune.trino.vc.it/Eventi",
       "numero": 1605
     },
@@ -14585,8 +14585,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valenza",
-      "attivi": 4,
-      "totale": 12,
+      "attivi": 2,
+      "totale": 14,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
     },
@@ -14648,8 +14648,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valle Lomellina",
-      "attivi": 1,
-      "totale": 1,
+      "attivi": 0,
+      "totale": 2,
       "url": "https://comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1628
     },
@@ -14685,7 +14685,7 @@
       "tipo": "Comune",
       "comune": "Varazze",
       "attivi": 3,
-      "totale": 31,
+      "totale": 39,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
     },
@@ -15206,7 +15206,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villafranca d'Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://www.comune.villafrancadasti.at.it/it/events",
       "numero": 1690
@@ -15242,8 +15242,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villalvernia",
-      "attivi": 0,
-      "totale": 2,
+      "attivi": 2,
+      "totale": 4,
       "url": "https://comune.villalvernia.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1694
     },
@@ -15377,7 +15377,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villanova d'Asti",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 4,
       "url": "https://www.comune.villanova.at.it/it/events",
       "numero": 1709
@@ -15405,7 +15405,7 @@
       "tipo": "Comune",
       "comune": "Villar San Costanzo",
       "attivi": 0,
-      "totale": 21,
+      "totale": 22,
       "url": "https://comune.villarsancostanzo.cn.it/Eventi",
       "numero": 1712
     },
@@ -15539,7 +15539,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 3,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
@@ -15584,7 +15584,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Virle Piemonte",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 2,
       "url": "https://comune.virlepiemonte.to.it/Eventi",
       "numero": 1732
@@ -15683,8 +15683,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voltaggio",
-      "attivi": 0,
-      "totale": 3,
+      "attivi": 1,
+      "totale": 5,
       "url": "https://comune.voltaggio.al.it/vivere-il-comune/eventi/",
       "numero": 1743
     },
@@ -15819,7 +15819,7 @@
       "tipo": "Aggregatore",
       "comune": "",
       "attivi": 0,
-      "totale": 103,
+      "totale": 116,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
     },
@@ -17510,7 +17510,7 @@
       "fonte": "facebook",
       "tipo": "Da classificare",
       "comune": "",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://www.facebook.com/teatrostabileditorino",
       "numero": 1946
@@ -17546,7 +17546,7 @@
       "fonte": "facebook",
       "tipo": "Da classificare",
       "comune": "",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 3,
       "url": "https://www.facebook.com/tpeteatroastra",
       "numero": 1950
