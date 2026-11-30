@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-11-27T04:59:51",
+  "generato_il": "2026-11-30T04:57:55",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 10,
-      "totale": 92,
+      "attivi": 9,
+      "totale": 95,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -248,8 +248,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 12,
-      "totale": 60,
+      "attivi": 11,
+      "totale": 61,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
     },
@@ -293,7 +293,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Altavilla Monferrato",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 10,
       "url": "https://comune.altavillamonferrato.al.it/Eventi",
       "numero": 33
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 5,
-      "totale": 92,
+      "totale": 94,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 35,
+      "attivi": 29,
       "totale": 100,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -1652,7 +1652,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Brandizzo",
-      "attivi": 7,
+      "attivi": 5,
       "totale": 23,
       "url": "https://comune.brandizzo.to.it/it-it/vivere-il-comune/eventi",
       "numero": 184
@@ -1878,7 +1878,7 @@
       "tipo": "Comune",
       "comune": "Busca",
       "attivi": 7,
-      "totale": 66,
+      "totale": 71,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -1886,7 +1886,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Buttigliera d'Asti",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 31,
       "url": "https://comune.buttigliera.at.it/Eventi",
       "numero": 210
@@ -2003,7 +2003,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Calosso",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 25,
       "url": "https://comune.calosso.at.it/Eventi",
       "numero": 223
@@ -2039,8 +2039,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Caluso",
-      "attivi": 7,
-      "totale": 25,
+      "attivi": 5,
+      "totale": 26,
       "url": "https://comune.caluso.to.it/vivere-il-comune/eventi/",
       "numero": 227
     },
@@ -2669,7 +2669,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carignano",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 44,
       "url": "https://comune.carignano.to.it/Eventi",
       "numero": 297
@@ -2903,8 +2903,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 6,
-      "totale": 36,
+      "attivi": 4,
+      "totale": 37,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 42,
+      "attivi": 39,
       "totale": 63,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -3443,7 +3443,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castellazzo Bormida",
-      "attivi": 7,
+      "attivi": 6,
       "totale": 19,
       "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi",
       "numero": 383
@@ -3587,7 +3587,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castelletto d'Erro",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 3,
       "url": "https://comune.castellettoderro.al.it/Eventi",
       "numero": 399
@@ -3902,7 +3902,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castiglione Torinese",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 40,
       "url": "https://comune.castiglionetorinese.to.it/Eventi",
       "numero": 434
@@ -4100,7 +4100,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Celle Enomondo",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://comune.celleenomondo.at.it/it/events",
       "numero": 456
@@ -4181,8 +4181,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Centallo",
-      "attivi": 0,
-      "totale": 8,
+      "attivi": 1,
+      "totale": 9,
       "url": "https://comune.centallo.cn.it/Eventi",
       "numero": 465
     },
@@ -4433,7 +4433,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cessole",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 16,
       "url": "https://comune.cessole.at.it/Eventi",
       "numero": 493
@@ -4865,7 +4865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Collegno",
-      "attivi": 7,
+      "attivi": 5,
       "totale": 13,
       "url": "https://www.comune.collegno.to.it/vivere-il-comune/eventi/",
       "numero": 541
@@ -5315,7 +5315,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Crescentino",
-      "attivi": 4,
+      "attivi": 2,
       "totale": 18,
       "url": "https://comune.crescentino.vc.it/Eventi",
       "numero": 591
@@ -5369,8 +5369,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 5,
-      "totale": 23,
+      "attivi": 4,
+      "totale": 24,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -5864,7 +5864,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Fossano",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 29,
       "url": "https://comune.fossano.cn.it/vivere-il-comune/eventi/",
       "numero": 652
@@ -5963,8 +5963,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Francavilla Bisio",
-      "attivi": 2,
-      "totale": 24,
+      "attivi": 6,
+      "totale": 28,
       "url": "https://comune.francavillabisio.al.it/Eventi",
       "numero": 663
     },
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 1,
-      "totale": 12,
+      "attivi": 0,
+      "totale": 13,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -6324,7 +6324,7 @@
       "tipo": "Comune",
       "comune": "Gavi",
       "attivi": 2,
-      "totale": 21,
+      "totale": 22,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
     },
@@ -6413,7 +6413,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Godiasco Salice Terme",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 68,
       "url": "https://comune.godiascosaliceterme.pv.it/Eventi",
       "numero": 713
@@ -7061,7 +7061,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Livorno Ferraris",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 5,
       "url": "https://www.comune.livornoferraris.vc.it/it-it/vivere-il-comune/eventi",
       "numero": 785
@@ -7214,7 +7214,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Maglione",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 4,
       "url": "https://comune.maglione.to.it/it-it/vivere-il-comune/eventi",
       "numero": 802
@@ -8672,7 +8672,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Montalenghe",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 6,
       "url": "https://www.comune.montalenghe.to.it/it-it/vivere-il-comune/eventi",
       "numero": 964
@@ -9447,7 +9447,7 @@
       "tipo": "Comune",
       "comune": "Nichelino",
       "attivi": 6,
-      "totale": 22,
+      "totale": 24,
       "url": "https://comune.nichelino.to.it/vivere-il-comune/eventi/",
       "numero": 1050
     },
@@ -9608,7 +9608,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "None",
-      "attivi": 3,
+      "attivi": 1,
       "totale": 62,
       "url": "https://comune.none.to.it/Eventi",
       "numero": 1068
@@ -9635,8 +9635,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novello",
-      "attivi": 1,
-      "totale": 33,
+      "attivi": 2,
+      "totale": 34,
       "url": "https://comune.novello.cn.it/Eventi",
       "numero": 1071
     },
@@ -9653,7 +9653,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novi Ligure",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 14,
       "url": "https://comune.noviligure.al.it/it/events",
       "numero": 1073
@@ -10391,8 +10391,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 17,
-      "totale": 123,
+      "attivi": 11,
+      "totale": 124,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
     },
@@ -10481,7 +10481,7 @@
       "fonte": "facebook",
       "tipo": "Comune",
       "comune": "Pietra Marazzi",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 5,
       "url": "https://www.facebook.com/comunedipietramarazzi",
       "numero": 1165
@@ -10535,7 +10535,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 3,
+      "attivi": 1,
       "totale": 26,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
@@ -11075,8 +11075,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Predosa",
-      "attivi": 2,
-      "totale": 9,
+      "attivi": 4,
+      "totale": 11,
       "url": "https://comune.predosa.al.it/vivere-il-comune/eventi/",
       "numero": 1231
     },
@@ -12452,7 +12452,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Benigno Canavese",
-      "attivi": 5,
+      "attivi": 2,
       "totale": 10,
       "url": "https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/",
       "numero": 1384
@@ -12722,7 +12722,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Raffaele Cimena",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 82,
       "url": "https://comune.sanraffaelecimena.to.it/Eventi",
       "numero": 1414
@@ -12884,8 +12884,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sannazzaro de' Burgondi",
-      "attivi": 1,
-      "totale": 10,
+      "attivi": 2,
+      "totale": 11,
       "url": "https://www.comune.sannazzarodeburgondi.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1432
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 5,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -13856,7 +13856,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tagliolo Monferrato",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 23,
       "url": "https://comune.tagliolomonferrato.al.it/Eventi",
       "numero": 1540
@@ -13866,7 +13866,7 @@
       "tipo": "Comune",
       "comune": "Tarantasca",
       "attivi": 3,
-      "totale": 59,
+      "totale": 60,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
     },
@@ -14441,7 +14441,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trino",
-      "attivi": 11,
+      "attivi": 9,
       "totale": 82,
       "url": "https://comune.trino.vc.it/Eventi",
       "numero": 1605
@@ -14586,7 +14586,7 @@
       "tipo": "Comune",
       "comune": "Valenza",
       "attivi": 11,
-      "totale": 26,
+      "totale": 28,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
     },
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 41,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15539,8 +15539,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 2,
-      "totale": 5,
+      "attivi": 3,
+      "totale": 6,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
     },
@@ -15683,7 +15683,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voltaggio",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 6,
       "url": "https://comune.voltaggio.al.it/vivere-il-comune/eventi/",
       "numero": 1743
@@ -15819,7 +15819,7 @@
       "tipo": "Aggregatore",
       "comune": "",
       "attivi": 0,
-      "totale": 119,
+      "totale": 121,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
     },
@@ -17566,7 +17566,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/banda_costigliole",
+      "url": "https://www.instagram.com/alessialocaladv",
       "numero": 1952
     },
     {
@@ -17575,7 +17575,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/borgo_sanmarzanotto",
+      "url": "https://www.instagram.com/banda_costigliole",
       "numero": 1953
     },
     {
@@ -17584,7 +17584,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/borgotorretta",
+      "url": "https://www.instagram.com/borgo_sanmarzanotto",
       "numero": 1954
     },
     {
@@ -17593,7 +17593,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/castel_boglione",
+      "url": "https://www.instagram.com/borgotorretta",
       "numero": 1955
     },
     {
@@ -17602,7 +17602,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/castiglione.tinella",
+      "url": "https://www.instagram.com/castel_boglione",
       "numero": 1956
     },
     {
@@ -17611,7 +17611,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/castiglionet_ouristoffice",
+      "url": "https://www.instagram.com/castiglione.tinella",
       "numero": 1957
     },
     {
@@ -17620,7 +17620,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/citta_di_alba",
+      "url": "https://www.instagram.com/castiglionet_ouristoffice",
       "numero": 1958
     },
     {
@@ -17629,7 +17629,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/comune_loazzolo",
+      "url": "https://www.instagram.com/citta_di_alba",
       "numero": 1959
     },
     {
@@ -17638,7 +17638,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/comune_mongardino",
+      "url": "https://www.instagram.com/comune_loazzolo",
       "numero": 1960
     },
     {
@@ -17647,7 +17647,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/comunebra",
+      "url": "https://www.instagram.com/comune_mongardino",
       "numero": 1961
     },
     {
@@ -17656,7 +17656,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/comunedivalfenera",
+      "url": "https://www.instagram.com/comunebra",
       "numero": 1962
     },
     {
@@ -17665,7 +17665,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/consorzio.astidocg",
+      "url": "https://www.instagram.com/comunedivalfenera",
       "numero": 1963
     },
     {
@@ -17674,7 +17674,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/contessa.di.castiglione",
+      "url": "https://www.instagram.com/consorzio.astidocg",
       "numero": 1964
     },
     {
@@ -17683,7 +17683,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/daop_alessandria",
+      "url": "https://www.instagram.com/contessa.di.castiglione",
       "numero": 1965
     },
     {
@@ -17692,7 +17692,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/daop_asti",
+      "url": "https://www.instagram.com/daop_alessandria",
       "numero": 1966
     },
     {
@@ -17701,7 +17701,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/daop_cuneo",
+      "url": "https://www.instagram.com/daop_asti",
       "numero": 1967
     },
     {
@@ -17710,7 +17710,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/davinavillien",
+      "url": "https://www.instagram.com/daop_cuneo",
       "numero": 1968
     },
     {
@@ -17719,7 +17719,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/dhom_enogastroteca",
+      "url": "https://www.instagram.com/davinavillien",
       "numero": 1969
     },
     {
@@ -17728,7 +17728,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/doglianiturismo",
+      "url": "https://www.instagram.com/dhom_enogastroteca",
       "numero": 1970
     },
     {
@@ -17737,7 +17737,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/doujador",
+      "url": "https://www.instagram.com/doglianiturismo",
       "numero": 1971
     },
     {
@@ -17746,7 +17746,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/fieradelrapule",
+      "url": "https://www.instagram.com/doujador",
       "numero": 1972
     },
     {
@@ -17755,7 +17755,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/fieranocciola_cortemilia",
+      "url": "https://www.instagram.com/fieradelrapule",
       "numero": 1973
     },
     {
@@ -17764,7 +17764,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/lizausdenbergen",
+      "url": "https://www.instagram.com/fieranocciola_cortemilia",
       "numero": 1974
     },
     {
@@ -17773,7 +17773,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/mancini1978",
+      "url": "https://www.instagram.com/lizausdenbergen",
       "numero": 1975
     },
     {
@@ -17782,7 +17782,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/mineteatranti",
+      "url": "https://www.instagram.com/mancini1978",
       "numero": 1976
     },
     {
@@ -17791,7 +17791,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/mirabiliafestival",
+      "url": "https://www.instagram.com/mineteatranti",
       "numero": 1977
     },
     {
@@ -17800,7 +17800,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/montigliomonferrato_infopoint",
+      "url": "https://www.instagram.com/mirabiliafestival",
       "numero": 1978
     },
     {
@@ -17809,7 +17809,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/nizza_monferrato",
+      "url": "https://www.instagram.com/montigliomonferrato_infopoint",
       "numero": 1979
     },
     {
@@ -17818,7 +17818,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/pescheria.abissi.asti",
+      "url": "https://www.instagram.com/nizza_monferrato",
       "numero": 1980
     },
     {
@@ -17827,7 +17827,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco.casalcermelli",
+      "url": "https://www.instagram.com/pescheria.abissi.asti",
       "numero": 1981
     },
     {
@@ -17836,7 +17836,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco.pray",
+      "url": "https://www.instagram.com/proloco.casalcermelli",
       "numero": 1982
     },
     {
@@ -17845,7 +17845,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco_giaveno",
+      "url": "https://www.instagram.com/proloco.pray",
       "numero": 1983
     },
     {
@@ -17854,7 +17854,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco_incisa_scapaccino",
+      "url": "https://www.instagram.com/proloco_giaveno",
       "numero": 1984
     },
     {
@@ -17863,7 +17863,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco_revigliasco_asti",
+      "url": "https://www.instagram.com/proloco_incisa_scapaccino",
       "numero": 1985
     },
     {
@@ -17872,7 +17872,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco_rocchettatanaro",
+      "url": "https://www.instagram.com/proloco_revigliasco_asti",
       "numero": 1986
     },
     {
@@ -17881,7 +17881,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/proloco_vesime",
+      "url": "https://www.instagram.com/proloco_rocchettatanaro",
       "numero": 1987
     },
     {
@@ -17890,7 +17890,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolococameri",
+      "url": "https://www.instagram.com/proloco_vesime",
       "numero": 1988
     },
     {
@@ -17899,7 +17899,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolococanelli",
+      "url": "https://www.instagram.com/prolococameri",
       "numero": 1989
     },
     {
@@ -17908,7 +17908,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocodisantostefanobelbo",
+      "url": "https://www.instagram.com/prolococanelli",
       "numero": 1990
     },
     {
@@ -17917,7 +17917,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocodogliani",
+      "url": "https://www.instagram.com/prolocodisantostefanobelbo",
       "numero": 1991
     },
     {
@@ -17926,7 +17926,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocoisola",
+      "url": "https://www.instagram.com/prolocodogliani",
       "numero": 1992
     },
     {
@@ -17935,7 +17935,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocomaddalene",
+      "url": "https://www.instagram.com/prolocoisola",
       "numero": 1993
     },
     {
@@ -17944,7 +17944,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocomontechiaro11",
+      "url": "https://www.instagram.com/prolocomaddalene",
       "numero": 1994
     },
     {
@@ -17953,7 +17953,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocomottadicostigliole",
+      "url": "https://www.instagram.com/prolocomontechiaro11",
       "numero": 1995
     },
     {
@@ -17962,7 +17962,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/prolocosanmarzanottoaps",
+      "url": "https://www.instagram.com/prolocomottadicostigliole",
       "numero": 1996
     },
     {
@@ -17971,7 +17971,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/sagrecastellalfero",
+      "url": "https://www.instagram.com/prolocosanmarzanottoaps",
       "numero": 1997
     },
     {
@@ -17980,7 +17980,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/sagreinitalia",
+      "url": "https://www.instagram.com/sagrecastellalfero",
       "numero": 1998
     },
     {
@@ -17989,7 +17989,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/sanbenedetto.eventi",
+      "url": "https://www.instagram.com/sagreinitalia",
       "numero": 1999
     },
     {
@@ -17998,7 +17998,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/scavalcamontagne",
+      "url": "https://www.instagram.com/sanbenedetto.eventi",
       "numero": 2000
     },
     {
@@ -18007,7 +18007,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/sushikoizen168",
+      "url": "https://www.instagram.com/scavalcamontagne",
       "numero": 2001
     },
     {
@@ -18016,7 +18016,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/sushistar_canelli",
+      "url": "https://www.instagram.com/sushikoizen168",
       "numero": 2002
     },
     {
@@ -18025,7 +18025,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/villaggio_narrante",
+      "url": "https://www.instagram.com/sushistar_canelli",
       "numero": 2003
     },
     {
@@ -18034,7 +18034,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/visit.asti",
+      "url": "https://www.instagram.com/villaggio_narrante",
       "numero": 2004
     },
     {
@@ -18043,7 +18043,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/visitcanelli",
+      "url": "https://www.instagram.com/visit.asti",
       "numero": 2005
     },
     {
@@ -18052,8 +18052,17 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.instagram.com/visitgattinara",
+      "url": "https://www.instagram.com/visitcanelli",
       "numero": 2006
+    },
+    {
+      "fonte": "instagram",
+      "tipo": "Da classificare",
+      "comune": "",
+      "attivi": 0,
+      "totale": 0,
+      "url": "https://www.instagram.com/visitgattinara",
+      "numero": 2007
     },
     {
       "fonte": "facebook",
@@ -18062,7 +18071,7 @@
       "attivi": 0,
       "totale": 0,
       "url": "https://www.facebook.com/teatrochiabrera/",
-      "numero": 2007
+      "numero": 2008
     },
     {
       "fonte": "instagram",
@@ -18071,15 +18080,6 @@
       "attivi": 0,
       "totale": 0,
       "url": "https://www.instagram.com/teatrochiabrera/",
-      "numero": 2008
-    },
-    {
-      "fonte": "web",
-      "tipo": "Teatro",
-      "comune": "",
-      "attivi": 0,
-      "totale": 0,
-      "url": "https://unionemusicale.it/teatro-vittoria/",
       "numero": 2009
     },
     {
@@ -18088,7 +18088,7 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.arte-e-tecnica.it/stagione-teatrale-moncalvo/",
+      "url": "https://unionemusicale.it/teatro-vittoria/",
       "numero": 2010
     },
     {
@@ -18097,8 +18097,17 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/teatro-toselli-la-stagione-2025-2026/",
+      "url": "https://www.arte-e-tecnica.it/stagione-teatrale-moncalvo/",
       "numero": 2011
+    },
+    {
+      "fonte": "web",
+      "tipo": "Teatro",
+      "comune": "",
+      "attivi": 0,
+      "totale": 0,
+      "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/teatro-toselli-la-stagione-2025-2026/",
+      "numero": 2012
     },
     {
       "fonte": "web",
@@ -18107,15 +18116,6 @@
       "attivi": 0,
       "totale": 6,
       "url": "https://www.comune.grugliasco.to.it/it/point-of-interest/teatro-perempruner",
-      "numero": 2012
-    },
-    {
-      "fonte": "web",
-      "tipo": "Teatro",
-      "comune": "",
-      "attivi": 0,
-      "totale": 0,
-      "url": "https://www.teatroalessandrino.it/",
       "numero": 2013
     },
     {
@@ -18124,8 +18124,17 @@
       "comune": "",
       "attivi": 0,
       "totale": 0,
-      "url": "https://www.teatrochiabrera.it/",
+      "url": "https://www.teatroalessandrino.it/",
       "numero": 2014
+    },
+    {
+      "fonte": "web",
+      "tipo": "Teatro",
+      "comune": "",
+      "attivi": 0,
+      "totale": 0,
+      "url": "https://www.teatrochiabrera.it/",
+      "numero": 2015
     }
   ]
 }
