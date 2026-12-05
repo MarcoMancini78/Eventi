@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-05T15:15:55",
+  "generato_il": "2026-12-05T22:10:15",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 16,
-      "totale": 102,
+      "attivi": 17,
+      "totale": 103,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 30,
-      "totale": 121,
+      "totale": 122,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -9609,7 +9609,7 @@
       "tipo": "Comune",
       "comune": "None",
       "attivi": 2,
-      "totale": 64,
+      "totale": 65,
       "url": "https://comune.none.to.it/Eventi",
       "numero": 1068
     },

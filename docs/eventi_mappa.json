@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-05T15:15:54",
+  "generato_il": "2026-12-05T22:10:15",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -3367,16 +3367,16 @@
     {
       "id": "f99430c3ab86",
       "titolo": "Dolce Natale Ad Acqui Terme",
-      "descrizione": "Un’esperienza da assaporare e vivere tra gusto, luci e magia! Alle ore 15.00 – Ti Dono un Canto e le nostre storie tra realtà e ... ",
+      "descrizione": "Un’esperienza da assaporare e vivere tra gusto, luci e magia. PROGRAMMA:  VENERDI’ 11 DICEMBRE Alle ore 15.00 – Ti Dono un Canto e le nostre ... ",
       "comune": "Acqui Terme",
       "lat": 44.675145,
       "lon": 8.467546,
       "km": 29.6,
       "minuti": 40.0,
       "data_inizio": "2026-12-11",
-      "data_fine": "2026-12-11",
+      "data_fine": "2026-12-13",
       "tipologia": "altro",
-      "url": "https://turismo.comuneacqui.it/event/dolce-natale-ad-acqui-terme-12/",
+      "url": "https://turismo.comuneacqui.it/event/dolce-natale-ad-acqui-terme-6/",
       "url_approfondimento": "",
       "fonti": "comune-acqui-terme-turismo",
       "data_post": "",
@@ -3474,6 +3474,25 @@
       "url": "https://comune.busca.cn.it/s...montiamo-il-presepe-e-2479",
       "url_approfondimento": "",
       "fonti": "comune-busca",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "be5919486fd2",
+      "titolo": "Presentazione del libro “La Costruzione della città moderna Acqui al tempo di Saracco”",
+      "descrizione": "Il Rotary Club presenta il volume “La costruzione della città moderna”. Venerdì 11 dicembre, alle ore 17:00, presso l’Aula Magna del Liceo “Giuseppe Saracco” di ... ",
+      "comune": "Acqui Terme",
+      "lat": 44.675145,
+      "lon": 8.467546,
+      "km": 29.6,
+      "minuti": 40.0,
+      "data_inizio": "2026-12-11",
+      "data_fine": "2026-12-11",
+      "tipologia": "altro",
+      "url": "https://turismo.comuneacqui.it/event/presentazione-del-libro-la-costruzione-della-citta-moderna-acqui-al-tempo-di-saracco/",
+      "url_approfondimento": "",
+      "fonti": "comune-acqui-terme-turismo",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
