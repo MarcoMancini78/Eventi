@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-07T08:05:30",
+  "generato_il": "2026-12-07T18:48:59",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -1308,6 +1308,25 @@
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/geocromie-il-respiro-della-materia-il-silenzion-della-luce-claudio-ruax-133521-1-35c85714d0bbd40f4eba551d2f5f9035",
       "url_approfondimento": "",
       "fonti": "comune-gavi",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "e7d739caf9d8",
+      "titolo": "Sabati Favolosi di Dicembre",
+      "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
+      "comune": "Avigliana",
+      "lat": 45.077944,
+      "lon": 7.39839,
+      "km": 99.3,
+      "minuti": 86.0,
+      "data_inizio": "2026-12-05",
+      "data_fine": "2026-12-19",
+      "tipologia": "altro",
+      "url": "https://turismoavigliana.it/eventi/sabati-favolosi-di-dicembre/",
+      "url_approfondimento": "",
+      "fonti": "comune-avigliana-turismo",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
@@ -2872,8 +2891,8 @@
     },
     {
       "id": "285581c91f10",
-      "titolo": "Buszerosei+2 - Pasticcio di Natale",
-      "descrizione": "Spettacolo di Giulia Miniati e Francesca Alonge",
+      "titolo": "Buszerosei+2 - Sabato 12 dicembre - \"Pasticcio di Natale\"",
+      "descrizione": "Benvenuto ai nuovi nati nell'anno 2025",
       "comune": "Cambiano",
       "lat": 44.971416,
       "lon": 7.778698,
@@ -2882,7 +2901,7 @@
       "data_inizio": "2026-12-12",
       "data_fine": "2026-12-12",
       "tipologia": "altro",
-      "url": "https://comune.cambiano.to.it/eventi/in-gita-con-il-bus-copy-copy-copy-copy/",
+      "url": "https://comune.cambiano.to.it/eventi/benvenuto-ai-nuovi-nati-sabato-21-novembre-2026-copy/",
       "url_approfondimento": "",
       "fonti": "comune-cambiano",
       "data_post": "",
@@ -3189,6 +3208,25 @@
       "url": "https://turismo.comuneacqui.it/event/la-tana-del-grinch/",
       "url_approfondimento": "",
       "fonti": "comune-acqui-terme-turismo",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "4d178e077705",
+      "titolo": "Ludobus \"giocosamente\" e Lanternata per Piccini",
+      "descrizione": "Un pomeriggio dedicato al gioco e alla tradizione, tra giochi in legno, musica delle zampogne e la piccola lanternata di Natale per i più piccini per le vie di Spotorno.",
+      "comune": "Spotorno",
+      "lat": 44.227257,
+      "lon": 8.419177,
+      "km": 90.8,
+      "minuti": 100.0,
+      "data_inizio": "2026-12-12",
+      "data_fine": "2026-12-12",
+      "tipologia": "altro",
+      "url": "https://comune.spotorno.sv.it/eventi/ludobus-giocosamente-e-lanternata-per-piccini/",
+      "url_approfondimento": "",
+      "fonti": "comune-spotorno",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
