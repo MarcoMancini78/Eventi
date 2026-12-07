@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-06T18:24:36",
+  "generato_il": "2026-12-07T07:49:16",
   "fonti": [
     {
       "fonte": "facebook",
@@ -15,7 +15,7 @@
       "tipo": "Comune",
       "comune": "Acqui Terme",
       "attivi": 15,
-      "totale": 103,
+      "totale": 105,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -248,7 +248,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 11,
+      "attivi": 10,
       "totale": 65,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 30,
+      "attivi": 29,
       "totale": 123,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1553,7 +1553,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bosco Marengo",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 11,
       "url": "https://comune.boscomarengo.al.it/it-it/vivere-il-comune/eventi",
       "numero": 173
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 29,
+      "attivi": 27,
       "totale": 104,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -2003,7 +2003,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Calosso",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 27,
       "url": "https://comune.calosso.at.it/Eventi",
       "numero": 223
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 37,
+      "attivi": 36,
       "totale": 63,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -5027,7 +5027,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cortazzone",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 1,
       "url": "https://comune.cortazzone.at.it/",
       "numero": 559
@@ -5369,8 +5369,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 6,
-      "totale": 27,
+      "attivi": 7,
+      "totale": 28,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -6323,7 +6323,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 24,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
@@ -6935,7 +6935,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Lauriano",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 6,
       "url": "https://www.comune.lauriano.to.it/",
       "numero": 771
@@ -7151,7 +7151,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Lu e Cuccaro Monferrato",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 11,
       "url": "https://comune.luecuccaromonferrato.al.it/Eventi",
       "numero": 795
@@ -8672,7 +8672,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Montalenghe",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 6,
       "url": "https://www.comune.montalenghe.to.it/it-it/vivere-il-comune/eventi",
       "numero": 964
@@ -10391,7 +10391,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 22,
+      "attivi": 17,
       "totale": 143,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
@@ -14441,7 +14441,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trino",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 83,
       "url": "https://comune.trino.vc.it/Eventi",
       "numero": 1605
@@ -14648,7 +14648,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valle Lomellina",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 8,
       "url": "https://comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1628
