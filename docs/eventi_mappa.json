@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-08T07:48:46",
+  "generato_il": "2026-12-08T13:24:47",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2035,6 +2035,25 @@
       "quarantena": false
     },
     {
+      "id": "a8fc6ccbcd69",
+      "titolo": "Biciclettata di Babbo Natale e accensione delle luminarie natalizie",
+      "descrizione": "Martedì 8 Dicembre 2026, un pomeriggio di festa per grandi e piccini tra le vie di Occimiano, con la tradizionale biciclettata, l’accensione delle luminarie in Piazza Carlo Alberto, merenda e cioccolata calda.",
+      "comune": "Occimiano",
+      "lat": 45.060255,
+      "lon": 8.50764,
+      "km": 68.9,
+      "minuti": 62.0,
+      "data_inizio": "2026-12-08",
+      "data_fine": "2026-12-08",
+      "tipologia": "altro",
+      "url": "https://comune.occimiano.al.it/Dettaglionews?IDNews=430258",
+      "url_approfondimento": "",
+      "fonti": "comune-occimiano",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "2effb532894c",
       "titolo": "Conferenza-concerto: The Tokyo Ballet",
       "descrizione": "Conferenza-concerto legata allo spettacolo The Tokyo Ballet.",
@@ -2131,7 +2150,7 @@
     },
     {
       "id": "d48d2b6aada6",
-      "titolo": "Ecoprespi 2026",
+      "titolo": "L’uomo delle stelle – Docufilm",
       "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
       "comune": "Avigliana",
       "lat": 45.077944,
@@ -2139,9 +2158,9 @@
       "km": 99.3,
       "minuti": 86.0,
       "data_inizio": "2026-12-09",
-      "data_fine": "2026-12-09",
+      "data_fine": "2026-12-10",
       "tipologia": "altro",
-      "url": "https://turismoavigliana.it/eventi/ecoprespi-2026/",
+      "url": "https://turismoavigliana.it/eventi/luomo-delle-stelle-docufilm/",
       "url_approfondimento": "",
       "fonti": "comune-avigliana-turismo",
       "data_post": "",
@@ -3860,7 +3879,7 @@
     },
     {
       "id": "e81ae7924c7f",
-      "titolo": "Ecoprespi 2026",
+      "titolo": "A caccia di Stelle",
       "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
       "comune": "Avigliana",
       "lat": 45.077944,
@@ -3870,7 +3889,7 @@
       "data_inizio": "2026-12-15",
       "data_fine": "2026-12-15",
       "tipologia": "altro",
-      "url": "https://turismoavigliana.it/eventi/ecoprespi-2026/",
+      "url": "https://turismoavigliana.it/eventi/a-caccia-di-stelle/",
       "url_approfondimento": "",
       "fonti": "comune-avigliana-turismo",
       "data_post": "",
@@ -4335,7 +4354,7 @@
     },
     {
       "id": "f193ae5518ef",
-      "titolo": "HUNG GAR ASSOCIATION ASD corso di autodifesa",
+      "titolo": "Concerto di Natale",
       "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
       "comune": "Avigliana",
       "lat": 45.077944,
@@ -4343,9 +4362,9 @@
       "km": 99.3,
       "minuti": 86.0,
       "data_inizio": "2026-12-19",
-      "data_fine": "2026-12-19",
+      "data_fine": "2026-12-20",
       "tipologia": "altro",
-      "url": "https://turismoavigliana.it/eventi/25-novembre-2026-giornata-internazionale-contro-la-violenza-sulle-donne-309-992/",
+      "url": "https://turismoavigliana.it/eventi/concerto-di-natale-3/",
       "url_approfondimento": "",
       "fonti": "comune-avigliana-turismo",
       "data_post": "",
