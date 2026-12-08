@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-08T13:36:43",
+  "generato_il": "2026-12-08T18:13:20",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -3189,6 +3189,25 @@
       "url": "https://comune.spotorno.sv.it/eventi/ludobus-giocosamente-e-lanternata-per-piccini/",
       "url_approfondimento": "",
       "fonti": "comune-spotorno",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "084b7c21c3e1",
+      "titolo": "37° Mostra Internazionale del Presepio",
+      "descrizione": "Inaugurazione della 37° Mostra Internazionale del Presepio sabato 12 dicembre alle ore 11.00 presso il Movicentro. Orario di apertura nei giorni 12-13 e 19-20 dicembre ... ",
+      "comune": "Acqui Terme",
+      "lat": 44.675145,
+      "lon": 8.467546,
+      "km": 29.6,
+      "minuti": 40.0,
+      "data_inizio": "2026-12-12",
+      "data_fine": "2027-01-06",
+      "tipologia": "altro",
+      "url": "https://turismo.comuneacqui.it/event/37-mostra-internazionale-del-presepio/",
+      "url_approfondimento": "",
+      "fonti": "comune-acqui-terme-turismo",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
