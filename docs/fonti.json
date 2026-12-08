@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-07T19:02:20",
+  "generato_il": "2026-12-08T04:12:49",
   "fonti": [
     {
       "fonte": "facebook",
@@ -86,7 +86,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 15,
+      "attivi": 14,
       "totale": 99,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 27,
+      "attivi": 26,
       "totale": 104,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -4622,7 +4622,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Chivasso",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 56,
       "url": "https://www.comune.chivasso.to.it/it/events",
       "numero": 514
@@ -6323,8 +6323,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 3,
-      "totale": 24,
+      "attivi": 5,
+      "totale": 26,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 7,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -14441,7 +14441,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trino",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 83,
       "url": "https://comune.trino.vc.it/Eventi",
       "numero": 1605
