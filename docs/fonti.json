@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-09T08:27:12",
+  "generato_il": "2026-12-09T13:32:19",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 29,
-      "totale": 125,
+      "totale": 126,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -2903,8 +2903,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 3,
-      "totale": 38,
+      "attivi": 4,
+      "totale": 39,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -3443,8 +3443,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castellazzo Bormida",
-      "attivi": 4,
-      "totale": 19,
+      "attivi": 5,
+      "totale": 20,
       "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi",
       "numero": 383
     },
@@ -12551,8 +12551,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Giorgio Monferrato",
-      "attivi": 4,
-      "totale": 58,
+      "attivi": 5,
+      "totale": 59,
       "url": "https://comune.sangiorgiomonferrato.al.it/Eventi",
       "numero": 1395
     },
@@ -12722,8 +12722,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Raffaele Cimena",
-      "attivi": 0,
-      "totale": 82,
+      "attivi": 1,
+      "totale": 83,
       "url": "https://comune.sanraffaelecimena.to.it/Eventi",
       "numero": 1414
     },
@@ -15819,7 +15819,7 @@
       "tipo": "Aggregatore",
       "comune": "",
       "attivi": 0,
-      "totale": 122,
+      "totale": 123,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
     },
