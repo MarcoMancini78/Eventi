@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-09T13:44:15",
+  "generato_il": "2026-12-09T18:42:39",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 29,
-      "totale": 126,
+      "totale": 127,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 4,
-      "totale": 78,
+      "attivi": 5,
+      "totale": 79,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -2840,8 +2840,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casal Cermelli",
-      "attivi": 0,
-      "totale": 40,
+      "attivi": 2,
+      "totale": 42,
       "url": "https://comune.casalcermelli.al.it/Eventi",
       "numero": 316
     },
@@ -2903,8 +2903,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 4,
-      "totale": 39,
+      "attivi": 6,
+      "totale": 41,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -5369,8 +5369,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 7,
-      "totale": 28,
+      "attivi": 8,
+      "totale": 29,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -10391,8 +10391,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 15,
-      "totale": 143,
+      "attivi": 16,
+      "totale": 144,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
     },
@@ -10535,8 +10535,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 2,
-      "totale": 29,
+      "attivi": 3,
+      "totale": 30,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
     },
@@ -11615,8 +11615,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Rivoli",
-      "attivi": 0,
-      "totale": 4,
+      "attivi": 1,
+      "totale": 5,
       "url": "https://www.comune.rivoli.to.it/Vivere-il-comune/Eventi",
       "numero": 1291
     },
@@ -13730,8 +13730,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 1,
-      "totale": 7,
+      "attivi": 2,
+      "totale": 8,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
     },
@@ -15818,8 +15818,8 @@
       "fonte": "web",
       "tipo": "Aggregatore",
       "comune": "",
-      "attivi": 0,
-      "totale": 123,
+      "attivi": 2,
+      "totale": 125,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
     },
