@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-10T13:38:32",
+  "generato_il": "2026-12-10T22:48:34",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 13,
-      "totale": 106,
+      "attivi": 15,
+      "totale": 108,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -2039,8 +2039,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Caluso",
-      "attivi": 4,
-      "totale": 30,
+      "attivi": 6,
+      "totale": 32,
       "url": "https://comune.caluso.to.it/vivere-il-comune/eventi/",
       "numero": 227
     },
@@ -6413,8 +6413,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Godiasco Salice Terme",
-      "attivi": 0,
-      "totale": 68,
+      "attivi": 1,
+      "totale": 69,
       "url": "https://comune.godiascosaliceterme.pv.it/Eventi",
       "numero": 713
     },
@@ -13730,8 +13730,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 2,
-      "totale": 8,
+      "attivi": 6,
+      "totale": 12,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
     },
@@ -14685,7 +14685,7 @@
       "tipo": "Comune",
       "comune": "Varazze",
       "attivi": 1,
-      "totale": 46,
+      "totale": 49,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
     },
