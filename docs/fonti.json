@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-09T18:55:22",
+  "generato_il": "2026-12-10T08:54:20",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 29,
-      "totale": 127,
+      "totale": 128,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -2669,7 +2669,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carignano",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 50,
       "url": "https://comune.carignano.to.it/Eventi",
       "numero": 297
@@ -2904,7 +2904,7 @@
       "tipo": "Comune",
       "comune": "Casale Monferrato",
       "attivi": 6,
-      "totale": 41,
+      "totale": 42,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -4865,7 +4865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Collegno",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 13,
       "url": "https://www.comune.collegno.to.it/vivere-il-comune/eventi/",
       "numero": 541
@@ -5864,7 +5864,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Fossano",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 30,
       "url": "https://comune.fossano.cn.it/vivere-il-comune/eventi/",
       "numero": 652
@@ -10391,7 +10391,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 16,
+      "attivi": 15,
       "totale": 144,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
@@ -14171,7 +14171,7 @@
       "fonte": "web",
       "tipo": "Teatro",
       "comune": "Torino",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 9,
       "url": "https://www.teatroregio.torino.it/",
       "numero": 1575
@@ -15539,7 +15539,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 4,
+      "attivi": 2,
       "totale": 8,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
@@ -15818,7 +15818,7 @@
       "fonte": "web",
       "tipo": "Aggregatore",
       "comune": "",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 125,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
