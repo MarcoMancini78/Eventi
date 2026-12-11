@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-10T23:01:37",
+  "generato_il": "2026-12-11T13:16:55",
   "fonti": [
     {
       "fonte": "facebook",
@@ -15,7 +15,7 @@
       "tipo": "Comune",
       "comune": "Acqui Terme",
       "attivi": 15,
-      "totale": 108,
+      "totale": 109,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -86,7 +86,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 12,
+      "attivi": 11,
       "totale": 99,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
@@ -249,7 +249,7 @@
       "tipo": "Comune",
       "comune": "Alpignano",
       "attivi": 8,
-      "totale": 65,
+      "totale": 66,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
     },
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 29,
+      "attivi": 28,
       "totale": 128,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1220,7 +1220,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bergeggi",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 5,
       "url": "https://comune.bergeggi.sv.it/vivere-il-comune/eventi/",
       "numero": 136
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 25,
+      "attivi": 20,
       "totale": 104,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 5,
-      "totale": 79,
+      "attivi": 6,
+      "totale": 80,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -2003,7 +2003,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Calosso",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 27,
       "url": "https://comune.calosso.at.it/Eventi",
       "numero": 223
@@ -2669,8 +2669,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carignano",
-      "attivi": 5,
-      "totale": 50,
+      "attivi": 6,
+      "totale": 51,
       "url": "https://comune.carignano.to.it/Eventi",
       "numero": 297
     },
@@ -4649,7 +4649,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cigliano",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 35,
       "url": "https://cigliano.net/Eventi",
       "numero": 517
@@ -5639,7 +5639,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Envie",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 22,
       "url": "https://www.comune.envie.cn.it/",
       "numero": 627
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 0,
-      "totale": 13,
+      "attivi": 1,
+      "totale": 14,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -10392,7 +10392,7 @@
       "tipo": "Comune",
       "comune": "Pianezza",
       "attivi": 15,
-      "totale": 144,
+      "totale": 145,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
     },
@@ -13325,8 +13325,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Serravalle Scrivia",
-      "attivi": 1,
-      "totale": 13,
+      "attivi": 2,
+      "totale": 14,
       "url": "https://comune.serravalle-scrivia.al.it/vivere-il-comune/eventi/",
       "numero": 1481
     },
@@ -14586,7 +14586,7 @@
       "tipo": "Comune",
       "comune": "Valenza",
       "attivi": 12,
-      "totale": 32,
+      "totale": 33,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
     },
@@ -15818,7 +15818,7 @@
       "fonte": "web",
       "tipo": "Aggregatore",
       "comune": "",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 127,
       "url": "https://www.visitlmr.it/it/calendario-eventi",
       "numero": 1758
