@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-11T13:28:34",
+  "generato_il": "2026-12-11T18:14:22",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 28,
-      "totale": 128,
+      "totale": 130,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 6,
-      "totale": 80,
+      "attivi": 7,
+      "totale": 81,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -5315,8 +5315,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Crescentino",
-      "attivi": 5,
-      "totale": 23,
+      "attivi": 8,
+      "totale": 26,
       "url": "https://comune.crescentino.vc.it/Eventi",
       "numero": 591
     },
@@ -5585,8 +5585,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Druento",
-      "attivi": 3,
-      "totale": 59,
+      "attivi": 5,
+      "totale": 61,
       "url": "https://comune.druento.to.it/Eventi",
       "numero": 621
     },
