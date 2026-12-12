@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-12T08:56:57",
+  "generato_il": "2026-12-12T09:12:18",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2111,6 +2111,25 @@
       "quarantena": false
     },
     {
+      "id": "29e6418319c2",
+      "titolo": "Country Christmas Show",
+      "descrizione": "Spettacolo natalizio country organizzato dalla Pro Loco città di Canelli in collaborazione con i commercianti canellesi, con il patrocinio della Città di Canelli.",
+      "comune": "Canelli",
+      "lat": 44.719278,
+      "lon": 8.287138,
+      "km": 7.5,
+      "minuti": 13.0,
+      "data_inizio": "2026-12-12",
+      "data_fine": "2026-12-12",
+      "tipologia": "concerto",
+      "url": "https://www.instagram.com/p/Dgzfb-7gTti/",
+      "url_approfondimento": "",
+      "fonti": "feed-instagram-prolococittadicanelli",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "2617a408e4cd",
       "titolo": "MAChieri - Mostra Archeologica Chieri - Domenica 14 dicembre 2026",
       "descrizione": "Attività laboratoriale.",
@@ -2790,6 +2809,25 @@
       "url": "https://comune.busca.cn.it/casa-francotto:-speciale-ingresso-mercatino-e-2486",
       "url_approfondimento": "",
       "fonti": "comune-busca",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "920cdc3af469",
+      "titolo": "A spasso con i Babbi Natali AVIS",
+      "descrizione": "Pomeriggio di festa con ritrovo e giro in moto e vespa, camminata per le vie del paese con Babbo Natale e gli elfi, visita alla casa di riposo Zabert, mercatino di hobbisti e associazioni, animazioni per bambini e merenda con cioccolata calda, vin brûlé e panettone.",
+      "comune": "Valfenera",
+      "lat": 44.901746,
+      "lon": 7.964331,
+      "km": 36.2,
+      "minuti": 50.0,
+      "data_inizio": "2026-12-13",
+      "data_fine": "2026-12-13",
+      "tipologia": "bambini",
+      "url": "https://www.instagram.com/p/DgzjTfendCN/",
+      "url_approfondimento": "https://scontent-mxp1-1.cdninstagram.com/v/t39.30808-6/933781126_1485589443760932_4778851100767658543_n.jpg?stp=c0.0.1130.1413a_dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTczNTc0NDQ1Nzg3NTkyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTEzMS5zZHIucmVndWxhcl9waG90by5DMy5MRCJ9&_nc_ohc=sklTsh6cV54Q7kNvwGmOiwC&_nc_oc=Adp8MdB6EhwavJqnpRjaQTjsZzh4Yea_md3AIi4k3Tvl7tEgeFcPFlnv5qX9mdp8U82HGS7CEkVNYUyl4dC48RMp&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mxp1-1.cdninstagram.com&_nc_gid=FW_4GJ4bBBi-CBPNJLPiUg&_nc_ss=7a32e&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVUsRuWGkiUBLdt-6fL7lbnUoBkd-w39uc8nDLs3CC_JA&oe=6B22C62B",
+      "fonti": "feed-instagram-prolocovalfenera",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
@@ -4500,6 +4538,25 @@
       "url": "https://comune.spotorno.sv.it/eventi/gli-zampognari/",
       "url_approfondimento": "",
       "fonti": "comune-spotorno",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "504b0de797d9",
+      "titolo": "Santa Messa di Natale e tradizionale accensione del falò",
+      "descrizione": "Santa Messa di Natale e a seguire tradizionale accensione del falò con distribuzione di vin brûlé.",
+      "comune": "Valfenera",
+      "lat": 44.901746,
+      "lon": 7.964331,
+      "km": 36.2,
+      "minuti": 50.0,
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "tipologia": "altro",
+      "url": "https://www.instagram.com/p/DgzjTfendCN/",
+      "url_approfondimento": "https://scontent-mxp1-1.cdninstagram.com/v/t39.30808-6/933781126_1485589443760932_4778851100767658543_n.jpg?stp=c0.0.1130.1413a_dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTczNTc0NDQ1Nzg3NTkyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTEzMS5zZHIucmVndWxhcl9waG90by5DMy5MRCJ9&_nc_ohc=sklTsh6cV54Q7kNvwGmOiwC&_nc_oc=Adp8MdB6EhwavJqnpRjaQTjsZzh4Yea_md3AIi4k3Tvl7tEgeFcPFlnv5qX9mdp8U82HGS7CEkVNYUyl4dC48RMp&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mxp1-1.cdninstagram.com&_nc_gid=FW_4GJ4bBBi-CBPNJLPiUg&_nc_ss=7a32e&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVUsRuWGkiUBLdt-6fL7lbnUoBkd-w39uc8nDLs3CC_JA&oe=6B22C62B",
+      "fonti": "feed-instagram-prolocovalfenera",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
