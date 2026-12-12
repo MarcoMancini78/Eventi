@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-11T18:24:49",
+  "generato_il": "2026-12-12T08:56:57",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,7 +14,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 15,
+      "attivi": 13,
       "totale": 109,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 28,
+      "attivi": 26,
       "totale": 130,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 20,
+      "attivi": 19,
       "totale": 104,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 7,
-      "totale": 81,
+      "attivi": 6,
+      "totale": 82,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -2904,7 +2904,7 @@
       "tipo": "Comune",
       "comune": "Casale Monferrato",
       "attivi": 6,
-      "totale": 42,
+      "totale": 44,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 36,
+      "attivi": 35,
       "totale": 63,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -5369,7 +5369,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 8,
+      "attivi": 7,
       "totale": 29,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
@@ -5576,7 +5576,7 @@
       "fonte": "facebook",
       "tipo": "Comune",
       "comune": "Druento",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 12,
       "url": "https://www.facebook.com/comunedidruento",
       "numero": 620
@@ -5585,7 +5585,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Druento",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 61,
       "url": "https://comune.druento.to.it/Eventi",
       "numero": 621
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 1,
-      "totale": 14,
+      "attivi": 2,
+      "totale": 15,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -9356,7 +9356,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Narzole",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 19,
       "url": "https://www.comune.narzole.cn.it/Eventi",
       "numero": 1040
@@ -9608,7 +9608,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "None",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 65,
       "url": "https://comune.none.to.it/Eventi",
       "numero": 1068
@@ -9635,7 +9635,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novello",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 34,
       "url": "https://comune.novello.cn.it/Eventi",
       "numero": 1071
@@ -10391,7 +10391,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 15,
+      "attivi": 14,
       "totale": 145,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
@@ -10535,7 +10535,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 30,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
@@ -11615,7 +11615,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Rivoli",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 5,
       "url": "https://www.comune.rivoli.to.it/Vivere-il-comune/Eventi",
       "numero": 1291
@@ -13865,8 +13865,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tarantasca",
-      "attivi": 2,
-      "totale": 60,
+      "attivi": 4,
+      "totale": 63,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
     },
@@ -15539,8 +15539,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 2,
-      "totale": 8,
+      "attivi": 3,
+      "totale": 9,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
     },
