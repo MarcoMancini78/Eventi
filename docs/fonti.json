@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-14T09:18:41",
+  "generato_il": "2026-12-14T13:28:38",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 24,
-      "totale": 133,
+      "totale": 135,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -2003,8 +2003,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Calosso",
-      "attivi": 1,
-      "totale": 27,
+      "attivi": 2,
+      "totale": 28,
       "url": "https://comune.calosso.at.it/Eventi",
       "numero": 223
     },
@@ -5370,7 +5370,7 @@
       "tipo": "Comune",
       "comune": "Cuneo",
       "attivi": 5,
-      "totale": 29,
+      "totale": 30,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -9230,8 +9230,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Morozzo",
-      "attivi": 0,
-      "totale": 0,
+      "attivi": 1,
+      "totale": 1,
       "url": "https://comune.morozzo.cn.it/novita/categoria/19/Manifestazioni",
       "numero": 1026
     },
@@ -9653,8 +9653,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novi Ligure",
-      "attivi": 1,
-      "totale": 14,
+      "attivi": 2,
+      "totale": 15,
       "url": "https://comune.noviligure.al.it/it/events",
       "numero": 1073
     },
@@ -10391,8 +10391,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 11,
-      "totale": 145,
+      "attivi": 13,
+      "totale": 147,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
     },
@@ -10535,8 +10535,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 1,
-      "totale": 30,
+      "attivi": 3,
+      "totale": 32,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
     },
@@ -12722,8 +12722,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Raffaele Cimena",
-      "attivi": 0,
-      "totale": 83,
+      "attivi": 3,
+      "totale": 88,
       "url": "https://comune.sanraffaelecimena.to.it/Eventi",
       "numero": 1414
     },
@@ -15683,8 +15683,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voltaggio",
-      "attivi": 2,
-      "totale": 9,
+      "attivi": 3,
+      "totale": 10,
       "url": "https://comune.voltaggio.al.it/vivere-il-comune/eventi/",
       "numero": 1743
     },
