@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-14T09:01:08",
+  "generato_il": "2026-12-14T09:18:41",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2999,6 +2999,25 @@
       "url": "https://www.instagram.com/p/DgzjTfendCN/",
       "url_approfondimento": "https://scontent-mxp1-1.cdninstagram.com/v/t39.30808-6/933781126_1485589443760932_4778851100767658543_n.jpg?stp=c0.0.1130.1413a_dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTczNTc0NDQ1Nzg3NTkyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTEzMS5zZHIucmVndWxhcl9waG90by5DMy5MRCJ9&_nc_ohc=sklTsh6cV54Q7kNvwGmOiwC&_nc_oc=Adp8MdB6EhwavJqnpRjaQTjsZzh4Yea_md3AIi4k3Tvl7tEgeFcPFlnv5qX9mdp8U82HGS7CEkVNYUyl4dC48RMp&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mxp1-1.cdninstagram.com&_nc_gid=FW_4GJ4bBBi-CBPNJLPiUg&_nc_ss=7a32e&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVUsRuWGkiUBLdt-6fL7lbnUoBkd-w39uc8nDLs3CC_JA&oe=6B22C62B",
       "fonti": "feed-instagram-prolocovalfenera",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "1504a3c240a9",
+      "titolo": "Natale Montaldese",
+      "descrizione": "Festeggiamenti della Vigilia di Natale insieme con cioccolata calda, vin brûlé e panettone per scambiarsi gli auguri.",
+      "comune": "Montaldo Scarampi",
+      "lat": 44.830345,
+      "lon": 8.259052,
+      "km": 15.3,
+      "minuti": 23.0,
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "tipologia": "gastronomia",
+      "url": "https://www.instagram.com/p/Dg4hw0iBxsU/",
+      "url_approfondimento": "https://scontent-mxp2-1.cdninstagram.com/v/t51.82787-15/958153494_18078797558774900_8822528122691300274_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTEzNjM1NTI5NDk3Njc4OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BVCJ9&_nc_ohc=DySpOop5mysQ7kNvwHGkTlg&_nc_oc=Ado5wc6YqMkWRVDIV7Q3tUJhlstVGGq7L_JwAZUnHBBigLIU1Bg11ZZ2p7czkKl4ba7KWzKRn8eyW4JfSyrjtrYk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mxp2-1.cdninstagram.com&_nc_gid=ZNnt5i38Kdkk3n5WUSL9BA&_nc_ss=7a32e&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW07r8g-ZFyukqw8Z3qWMMwXlsezffbFjj9rzn6LBS7Gg&oe=6B256B27",
+      "fonti": "feed-instagram-proloco.montaldo.scarampi",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
