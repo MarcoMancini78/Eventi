@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T10:47:18",
+  "generato_il": "2026-12-16T13:13:20",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2322,7 +2322,7 @@
     {
       "id": "649823ab3090",
       "titolo": "Qui c'è odore di natale!",
-      "descrizione": "Laboratorio di narrazione e di invenzioni natalizieA cira di Valeria  De Cubellis",
+      "descrizione": "Laboratorio di narrazione e di invenzioni natalizieA cura di Valeria  De Cubellis",
       "comune": "None",
       "lat": 44.933143,
       "lon": 7.540121,
@@ -2372,6 +2372,25 @@
       "url": "https://turismo.comuneacqui.it/event/la-piccola-fiammiferaia/",
       "url_approfondimento": "",
       "fonti": "comune-acqui-terme-turismo",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "f15412be21e0",
+      "titolo": "Convegno Su Giacinto Menotti Serrati",
+      "descrizione": "Convegno sul direttore dell'Avanti! - Antifascista",
+      "comune": "Spotorno",
+      "lat": 44.227257,
+      "lon": 8.419177,
+      "km": 90.8,
+      "minuti": 100.0,
+      "data_inizio": "2026-12-19",
+      "data_fine": "2026-12-19",
+      "tipologia": "altro",
+      "url": "https://comune.spotorno.sv.it/eventi/convegno-su-giacinto-menotti-serrati/",
+      "url_approfondimento": "",
+      "fonti": "comune-spotorno",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
@@ -3004,6 +3023,25 @@
       "quarantena": false
     },
     {
+      "id": "9ae41486e2b9",
+      "titolo": "Concerto di Natale",
+      "descrizione": "L'Associazione Musica in Cerchio E.T.S., con il patrocinio del Comune di Pianezza, presenta il Concerto di Natale. L'evento vedrà l'esibizione del Coro delle Piccole Voci, del Coro Giovanile Cantharis e del Coro MIC.<br><br>Chiesa del Gesù - Pianezza",
+      "comune": "Pianezza",
+      "lat": 45.105847,
+      "lon": 7.543418,
+      "km": 91.5,
+      "minuti": 80.0,
+      "data_inizio": "2026-12-22",
+      "data_fine": "2026-12-22",
+      "tipologia": "altro",
+      "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi/concerto-di-natale-134506-1-e58ee0a5c8b6c76bd1b18b5a92275dc2",
+      "url_approfondimento": "",
+      "fonti": "comune-pianezza",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "4ca162290780",
       "titolo": "Ecoprespi 2026",
       "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
@@ -3189,6 +3227,25 @@
       "url": "https://www.instagram.com/p/Dg4hw0iBxsU/",
       "url_approfondimento": "https://scontent-mxp2-1.cdninstagram.com/v/t51.82787-15/958153494_18078797558774900_8822528122691300274_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTEzNjM1NTI5NDk3Njc4OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BVCJ9&_nc_ohc=DySpOop5mysQ7kNvwHGkTlg&_nc_oc=Ado5wc6YqMkWRVDIV7Q3tUJhlstVGGq7L_JwAZUnHBBigLIU1Bg11ZZ2p7czkKl4ba7KWzKRn8eyW4JfSyrjtrYk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mxp2-1.cdninstagram.com&_nc_gid=ZNnt5i38Kdkk3n5WUSL9BA&_nc_ss=7a32e&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW07r8g-ZFyukqw8Z3qWMMwXlsezffbFjj9rzn6LBS7Gg&oe=6B256B27",
       "fonti": "feed-instagram-proloco.montaldo.scarampi",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "e725603d305e",
+      "titolo": "Aspettando il Natale di Gesù",
+      "descrizione": "Concerto dei Musici di Santa Pelagia",
+      "comune": "Calosso",
+      "lat": 44.739837,
+      "lon": 8.227501,
+      "km": 0.0,
+      "minuti": 0.0,
+      "data_inizio": "2026-12-24",
+      "data_fine": "2026-12-24",
+      "tipologia": "altro",
+      "url": "https://comune.calosso.at.it/Dettaglionews?IDNews=431014",
+      "url_approfondimento": "",
+      "fonti": "comune-calosso",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
