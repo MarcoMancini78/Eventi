@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T13:29:12",
+  "generato_il": "2026-12-16T18:11:05",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -1866,7 +1866,7 @@
     {
       "id": "e5d0df4969c2",
       "titolo": "Un Natale spettacolare",
-      "descrizione": "<div>SABATO 19 DICEMBRE 2026<br><br></div><div>Spazio 750 – Via Pellizzari n.9/13<br>ore 15.00 – “Piccoli Suoni Lab” laboratori musicali per bambini con Amici della Musica, Sognacolori e Piccolo Principe<br>ore 18.00 – canti natalizi con Amici della Musica<br><br>Piazza Verdi <br>ore 16.00 – spettacolo di magia “Extravaganza” di Luca Regina in collaborazione con A.N.C.<br><br>Teatro Sociale – Cors",
+      "descrizione": "<div>SABATO 19 DICEMBRE 2026<br><br></div><div>Spazio 750 – Via Pellizzari n.9/13<br>ore 15.00 – “Piccoli Suoni Lab” laboratori musicali per bambini con Amici della Musica, Sognacolori e Piccolo Principe</div><div>ore 16.00 – spettacolo di magia “Extravaganza” di Luca Regina in collaborazione con A.N.C.<br>ore 18.00 – canti natalizi con Amici della Musica<br><br>Teatro Sociale – Corso Garibaldi n.",
       "comune": "Valenza",
       "lat": 45.014025,
       "lon": 8.645821,
@@ -2391,6 +2391,25 @@
       "url": "https://comune.spotorno.sv.it/eventi/convegno-su-giacinto-menotti-serrati/",
       "url_approfondimento": "",
       "fonti": "comune-spotorno",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "72d2151e5240",
+      "titolo": "44^ Edizione - Presepe di Castellazzo",
+      "descrizione": "<div>apertura:</div><div>giorni feriali dalle ore 15:00 alle ore 18:00</div><div>giorni festivi dalle ore 10:00 alle ore 12:00 e dalle ore 15:00 alle ore 18:00</div><div><br></div>",
+      "comune": "Castellazzo Bormida",
+      "lat": 44.84505,
+      "lon": 8.577245,
+      "km": 44.4,
+      "minuti": 56.0,
+      "data_inizio": "2026-12-19",
+      "data_fine": "2027-01-10",
+      "tipologia": "altro",
+      "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi/44-edizione-presepe-di-castellazzo-134513-1-78aff4697c291608ec197527581c2e90",
+      "url_approfondimento": "",
+      "fonti": "comune-castellazzo-bormida",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
@@ -3436,6 +3455,25 @@
       "url": "https://comune.busca.cn.it/vià-natalizia-da-prezzemolo-e-2488",
       "url_approfondimento": "",
       "fonti": "comune-busca",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "4b55ac050853",
+      "titolo": "“Natale tra Museo e Biblioteca 2026”: ultimo concerto - turno 1",
+      "descrizione": "Sabato 26 dicembre l’appuntamento conclusivo del ciclo, che coinvolge Biblioteca e Museo Civico",
+      "comune": "Casale Monferrato",
+      "lat": 45.136266,
+      "lon": 8.449813,
+      "km": 80.0,
+      "minuti": 68.0,
+      "data_inizio": "2026-12-26",
+      "data_fine": "2026-12-26",
+      "tipologia": "altro",
+      "url": "https://comune.casale-monferrato.al.it/eventi/natale-tra-museo-e-biblioteca-2026-ultimo-concerto-turno-1/",
+      "url_approfondimento": "",
+      "fonti": "comune-casale-monferrato",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
