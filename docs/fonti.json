@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-17T09:05:21",
+  "generato_il": "2026-12-18T00:29:38",
   "fonti": [
     {
       "fonte": "facebook",
@@ -87,7 +87,7 @@
       "tipo": "Comune",
       "comune": "Alba",
       "attivi": 10,
-      "totale": 101,
+      "totale": 102,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
     },
@@ -248,8 +248,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 7,
-      "totale": 68,
+      "attivi": 8,
+      "totale": 69,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
     },
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 20,
+      "attivi": 18,
       "totale": 108,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 2,
-      "totale": 83,
+      "attivi": 3,
+      "totale": 84,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -2741,7 +2741,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carrù",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 5,
       "url": "https://comune.carru.cn.it/Eventi",
       "numero": 305
@@ -3335,8 +3335,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 33,
-      "totale": 63,
+      "attivi": 37,
+      "totale": 67,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
     },
@@ -4181,8 +4181,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Centallo",
-      "attivi": 0,
-      "totale": 9,
+      "attivi": 1,
+      "totale": 10,
       "url": "https://comune.centallo.cn.it/Eventi",
       "numero": 465
     },
@@ -4865,7 +4865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Collegno",
-      "attivi": 4,
+      "attivi": 3,
       "totale": 13,
       "url": "https://www.comune.collegno.to.it/vivere-il-comune/eventi/",
       "numero": 541
@@ -5639,7 +5639,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Envie",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 22,
       "url": "https://www.comune.envie.cn.it/",
       "numero": 627
@@ -9653,7 +9653,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Novi Ligure",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 15,
       "url": "https://comune.noviligure.al.it/it/events",
       "numero": 1073
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 7,
+      "attivi": 6,
       "totale": 15,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -13866,7 +13866,7 @@
       "tipo": "Comune",
       "comune": "Tarantasca",
       "attivi": 2,
-      "totale": 64,
+      "totale": 65,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
     },
@@ -15539,7 +15539,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 10,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
