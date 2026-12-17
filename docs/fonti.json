@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-16T18:11:05",
+  "generato_il": "2026-12-17T08:53:25",
   "fonti": [
     {
       "fonte": "facebook",
@@ -86,7 +86,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 11,
+      "attivi": 10,
       "totale": 101,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
@@ -248,8 +248,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 6,
-      "totale": 67,
+      "attivi": 7,
+      "totale": 68,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
     },
@@ -626,8 +626,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 22,
-      "totale": 140,
+      "attivi": 21,
+      "totale": 141,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -2903,7 +2903,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 46,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
@@ -10391,7 +10391,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 13,
+      "attivi": 12,
       "totale": 148,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
@@ -13010,8 +13010,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Santo Stefano Roero",
-      "attivi": 1,
-      "totale": 2,
+      "attivi": 2,
+      "totale": 3,
       "url": "https://comune.santo-stefano-roero.cn.it/it-it/vivere-il-comune/eventi",
       "numero": 1446
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 8,
+      "attivi": 7,
       "totale": 15,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -13865,7 +13865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tarantasca",
-      "attivi": 4,
+      "attivi": 2,
       "totale": 64,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
@@ -14585,7 +14585,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valenza",
-      "attivi": 9,
+      "attivi": 8,
       "totale": 33,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
@@ -15539,8 +15539,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 2,
-      "totale": 9,
+      "attivi": 3,
+      "totale": 10,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
     },
