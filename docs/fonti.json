@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-18T18:25:52",
+  "generato_il": "2026-12-19T05:27:20",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 11,
-      "totale": 118,
+      "attivi": 12,
+      "totale": 119,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 21,
+      "attivi": 20,
       "totale": 141,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 18,
+      "attivi": 17,
       "totale": 108,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -2102,7 +2102,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cambiano",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 35,
       "url": "https://comune.cambiano.to.it/vivere-il-comune/eventi/",
       "numero": 234
@@ -2696,7 +2696,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carmagnola",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 15,
       "url": "https://comune.carmagnola.to.it/pagina133703_eventi.html",
       "numero": 300
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 50,
+      "attivi": 47,
       "totale": 80,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -5315,7 +5315,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Crescentino",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 26,
       "url": "https://comune.crescentino.vc.it/Eventi",
       "numero": 591
@@ -5369,7 +5369,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 30,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 1,
-      "totale": 15,
+      "attivi": 2,
+      "totale": 16,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -6323,8 +6323,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 3,
-      "totale": 27,
+      "attivi": 5,
+      "totale": 29,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
     },
@@ -12317,7 +12317,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Saliceto",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 16,
       "url": "https://comune.saliceto.cn.it/Eventi",
       "numero": 1369
@@ -13010,7 +13010,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Santo Stefano Roero",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 3,
       "url": "https://comune.santo-stefano-roero.cn.it/it-it/vivere-il-comune/eventi",
       "numero": 1446
@@ -13731,7 +13731,7 @@
       "tipo": "Comune",
       "comune": "Spotorno",
       "attivi": 7,
-      "totale": 16,
+      "totale": 17,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
     },
@@ -13865,7 +13865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tarantasca",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 65,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
@@ -14585,7 +14585,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valenza",
-      "attivi": 8,
+      "attivi": 7,
       "totale": 33,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
@@ -15683,7 +15683,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voltaggio",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 10,
       "url": "https://comune.voltaggio.al.it/vivere-il-comune/eventi/",
       "numero": 1743
