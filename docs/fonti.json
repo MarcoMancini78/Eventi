@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-21T04:24:44",
+  "generato_il": "2026-12-21T18:16:01",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 11,
-      "totale": 128,
+      "attivi": 12,
+      "totale": 129,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 18,
-      "totale": 145,
+      "totale": 148,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1877,8 +1877,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 2,
-      "totale": 84,
+      "attivi": 3,
+      "totale": 85,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
     },
@@ -5315,8 +5315,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Crescentino",
-      "attivi": 0,
-      "totale": 26,
+      "attivi": 6,
+      "totale": 32,
       "url": "https://comune.crescentino.vc.it/Eventi",
       "numero": 591
     },
@@ -5369,8 +5369,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 4,
-      "totale": 30,
+      "attivi": 6,
+      "totale": 32,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
     },
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 1,
-      "totale": 17,
+      "attivi": 2,
+      "totale": 18,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -10535,8 +10535,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 0,
-      "totale": 32,
+      "attivi": 3,
+      "totale": 35,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
     },
@@ -14684,8 +14684,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 0,
-      "totale": 49,
+      "attivi": 4,
+      "totale": 53,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
     },
