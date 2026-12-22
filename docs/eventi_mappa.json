@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-21T18:15:59",
+  "generato_il": "2026-12-22T08:41:27",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -1123,25 +1123,6 @@
       "quarantena": false
     },
     {
-      "id": "6aeda7e94699",
-      "titolo": "Spazio mamme",
-      "descrizione": "",
-      "comune": "Chivasso",
-      "lat": 45.190959,
-      "lon": 7.887186,
-      "km": 76.1,
-      "minuti": 83.0,
-      "data_inizio": "2026-12-21",
-      "data_fine": "2026-12-21",
-      "tipologia": "bambini",
-      "url": "",
-      "url_approfondimento": "",
-      "fonti": "comune-chivasso",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
       "id": "9d43deb433f0",
       "titolo": "Castellazzo Bort",
       "descrizione": "<div>40+1 tavole originali del più popolare vignettista del '900</div><div><br></div><div>esposizione presso la Sala Consiliare del Comune di Castellazzo Bormida</div><div><br></div><div>orario di apertura: dal lunedì al sabato dalle ore 10:00 alle ore 12:00 (escluso giorni festivi).</div>",
@@ -1156,44 +1137,6 @@
       "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi/castellazzo-bort-133293-1-819d8774b6c142d4f0b523e6973e2aed",
       "url_approfondimento": "",
       "fonti": "comune-castellazzo-bormida",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
-      "id": "dec46a55fdaf",
-      "titolo": "Ecoprespi 2026",
-      "descrizione": "[fusion_builder_container type=\"flex\" hundred_percent=\"no\" hundred_percent_height=\"no\" min_height_medium=\"\" min_height_small=\"\" min_height=\"\" hundred_percent_height_scroll=\"no\" align_content=\"stretch\" flex_align_items=\"flex-start\" flex_justify_content=\"flex-start\" flex_wrap_medium=\"\" flex_wrap_small=\"\" flex_wrap=\"wrap\" flex_column_spacing=\"\" hundred_percent_height_center_content=\"yes\" equal_height",
-      "comune": "Avigliana",
-      "lat": 45.077944,
-      "lon": 7.39839,
-      "km": 99.3,
-      "minuti": 86.0,
-      "data_inizio": "2026-12-21",
-      "data_fine": "2026-12-21",
-      "tipologia": "altro",
-      "url": "https://turismoavigliana.it/eventi/ecoprespi-2026/",
-      "url_approfondimento": "",
-      "fonti": "comune-avigliana-turismo",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
-      "id": "8ca48d8f0e12",
-      "titolo": "Torneo di Pallamano Solidale",
-      "descrizione": "Un’occasione di sport e divertimento, ma anche un momento di riflessione sul valore della solidarietà. Non è necessario fare grandi donazioni: anche un piccolo contributo, ... ",
-      "comune": "Acqui Terme",
-      "lat": 44.675145,
-      "lon": 8.467546,
-      "km": 29.6,
-      "minuti": 40.0,
-      "data_inizio": "2026-12-21",
-      "data_fine": "2026-12-21",
-      "tipologia": "altro",
-      "url": "https://turismo.comuneacqui.it/event/torneo-solidale-di-pallamano/",
-      "url_approfondimento": "",
-      "fonti": "comune-acqui-terme-turismo",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
