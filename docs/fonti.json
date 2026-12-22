@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-22T08:41:28",
+  "generato_il": "2026-12-22T09:22:08",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 17,
-      "totale": 148,
+      "totale": 150,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -15638,8 +15638,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voghera",
-      "attivi": 0,
-      "totale": 15,
+      "attivi": 1,
+      "totale": 16,
       "url": "https://comune.voghera.pv.it/it/events",
       "numero": 1738
     },
