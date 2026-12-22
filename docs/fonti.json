@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-22T09:22:08",
+  "generato_il": "2026-12-22T13:11:12",
   "fonti": [
     {
       "fonte": "facebook",
@@ -627,7 +627,7 @@
       "tipo": "Comune",
       "comune": "Avigliana",
       "attivi": 17,
-      "totale": 150,
+      "totale": 152,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -3443,8 +3443,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castellazzo Bormida",
-      "attivi": 3,
-      "totale": 21,
+      "attivi": 4,
+      "totale": 22,
       "url": "https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi",
       "numero": 383
     },
@@ -9689,8 +9689,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Occimiano",
-      "attivi": 0,
-      "totale": 31,
+      "attivi": 1,
+      "totale": 32,
       "url": "https://comune.occimiano.al.it/Eventi",
       "numero": 1077
     },
@@ -14315,8 +14315,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trana",
-      "attivi": 0,
-      "totale": 47,
+      "attivi": 1,
+      "totale": 48,
       "url": "https://comune.trana.to.it/Eventi",
       "numero": 1591
     },
@@ -14684,8 +14684,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 4,
-      "totale": 53,
+      "attivi": 5,
+      "totale": 54,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
     },
