@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-23T09:35:25",
+  "generato_il": "2026-12-23T13:23:58",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -3270,6 +3270,44 @@
       "quarantena": false
     },
     {
+      "id": "5a7360c75b88",
+      "titolo": "\"Oh, my dog\"",
+      "descrizione": "\"Oh, my dog\"",
+      "comune": "Villarbasse",
+      "lat": 45.045145,
+      "lon": 7.468418,
+      "km": 90.4,
+      "minuti": 83.0,
+      "data_inizio": "2027-01-17",
+      "data_fine": "2027-01-17",
+      "tipologia": "altro",
+      "url": "https://comune.villarbasse.to.it/Dettaglionews?IDNews=432812",
+      "url_approfondimento": "",
+      "fonti": "comune-villarbasse",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "48ac62931509",
+      "titolo": "S. Messa e benedizione animali",
+      "descrizione": "S. Messa e benedizione animali",
+      "comune": "Villarbasse",
+      "lat": 45.045145,
+      "lon": 7.468418,
+      "km": 90.4,
+      "minuti": 83.0,
+      "data_inizio": "2027-01-17",
+      "data_fine": "2027-01-17",
+      "tipologia": "altro",
+      "url": "https://comune.villarbasse.to.it/Dettaglionews?IDNews=432808",
+      "url_approfondimento": "",
+      "fonti": "comune-villarbasse",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "088e7a3b4f74",
       "titolo": "Il potere delle tue scelte fra stereotipi e linguaggio",
       "descrizione": "Un percorso di confronto e attività pratiche su stereotipi, linguaggio e consumo",
@@ -3460,6 +3498,25 @@
       "quarantena": false
     },
     {
+      "id": "041867119daa",
+      "titolo": "Giornata della memoria",
+      "descrizione": "Giornata della memoria",
+      "comune": "Villarbasse",
+      "lat": 45.045145,
+      "lon": 7.468418,
+      "km": 90.4,
+      "minuti": 83.0,
+      "data_inizio": "2027-01-27",
+      "data_fine": "2027-01-27",
+      "tipologia": "altro",
+      "url": "https://comune.villarbasse.to.it/Dettaglionews?IDNews=432816",
+      "url_approfondimento": "",
+      "fonti": "comune-villarbasse",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "fe0c093d8393",
       "titolo": "Andy Warhol: dal Sacro al Profano attraverso le foto dello Studio 54 di Allan Tannenbaum",
       "descrizione": "",
@@ -3531,6 +3588,25 @@
       "url": "",
       "url_approfondimento": "",
       "fonti": "comune-castagnole-delle-lanze",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "86c5510db9d5",
+      "titolo": "Spettacolo teatrale \"Progetto Senegal - Danze e canti\"",
+      "descrizione": "Spettacolo teatrale \"Progetto Senegal - Danze e canti\"",
+      "comune": "Villarbasse",
+      "lat": 45.045145,
+      "lon": 7.468418,
+      "km": 90.4,
+      "minuti": 83.0,
+      "data_inizio": "2027-02-04",
+      "data_fine": "2027-02-04",
+      "tipologia": "altro",
+      "url": "https://comune.villarbasse.to.it/Dettaglionews?IDNews=432829",
+      "url_approfondimento": "",
+      "fonti": "comune-villarbasse",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
