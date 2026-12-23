@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-22T18:22:59",
+  "generato_il": "2026-12-23T09:21:23",
   "fonti": [
     {
       "fonte": "facebook",
@@ -15,7 +15,7 @@
       "tipo": "Comune",
       "comune": "Acqui Terme",
       "attivi": 11,
-      "totale": 129,
+      "totale": 130,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -86,7 +86,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 9,
+      "attivi": 6,
       "totale": 102,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
@@ -248,7 +248,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 7,
+      "attivi": 6,
       "totale": 71,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
@@ -626,8 +626,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 17,
-      "totale": 154,
+      "attivi": 16,
+      "totale": 156,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1877,7 +1877,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Busca",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 85,
       "url": "https://comune.busca.cn.it/vivere-il-comune/eventi/",
       "numero": 209
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 43,
+      "attivi": 42,
       "totale": 80,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -10391,7 +10391,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pianezza",
-      "attivi": 8,
+      "attivi": 6,
       "totale": 148,
       "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1155
@@ -12884,7 +12884,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sannazzaro de' Burgondi",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 13,
       "url": "https://www.comune.sannazzarodeburgondi.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1432
@@ -13865,7 +13865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tarantasca",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 66,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
@@ -14315,7 +14315,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Trana",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 48,
       "url": "https://comune.trana.to.it/Eventi",
       "numero": 1591
@@ -15539,8 +15539,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 2,
-      "totale": 10,
+      "attivi": 3,
+      "totale": 11,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
     },
