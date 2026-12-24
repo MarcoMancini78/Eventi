@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-24T09:04:44",
+  "generato_il": "2026-12-24T13:19:38",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2244,6 +2244,25 @@
       "quarantena": false
     },
     {
+      "id": "456fadf81bcf",
+      "titolo": "Capodanno di Alba",
+      "descrizione": "Festeggiamenti per salutare il nuovo anno in piazza Risorgimento: dalle 16.00 Capodanno dei Bimbi con laboratori, Nutella Party e animazione; dalle 16.30 esposizione di un'opera di Giovanni Perico; dalle 18.00 maxi schermo con gli eventi dell'anno; dalle 21.30 ascensioni in mongolfiera nel Cortile della Maddalena; dalle 22.00 spettacolo di luci e musica, concerto dei Supertelegattoni alle 22.30 e ",
+      "comune": "Alba",
+      "lat": 44.700724,
+      "lon": 8.035779,
+      "km": 24.3,
+      "minuti": 32.0,
+      "data_inizio": "2026-12-31",
+      "data_fine": "2027-01-01",
+      "tipologia": "altro",
+      "url": "https://comune.alba.cn.it/it/news/capodanno-in-festa-con-musica-spettacolo-luci-e-altre-iniziative-per-salutare-insieme-il-nuovo-anno",
+      "url_approfondimento": "https://comune.alba.cn.it/s3/720x960/s3/102/media/comunicati-stampa/2026/capodanno_piazza_risorgimento_31_12_2025_gdivino-113.jpg",
+      "fonti": "comune-alba",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "fb8a157bb069",
       "titolo": "Andy Warhol: dal Sacro al Profano attraverso le foto dello Studio 54 di Allan Tannenbaum",
       "descrizione": "",
@@ -4240,8 +4259,8 @@
     },
     {
       "id": "19fb0fdffd3f",
-      "titolo": "Stella",
-      "descrizione": "Spettacolo teatrale e coreografico di Padovani con Roberta Piazza e Andrea Rizzo, che racconta e ripercorre le vicende del sequestro Moro e gli anni delle Brigate Rosse.",
+      "titolo": "Canelli in Teatro - Stella",
+      "descrizione": "Spettacolo teatrale e coreografico ideato dal coreografo Padovani con Roberta Piazza e Andrea Rizzo, incentrato sulla vicenda del sequestro Moro e il covo delle Brigate Rosse.",
       "comune": "Canelli",
       "lat": 44.719278,
       "lon": 8.287138,
