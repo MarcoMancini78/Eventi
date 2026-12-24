@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-23T18:21:40",
+  "generato_il": "2026-12-24T08:52:50",
   "fonti": [
     {
       "fonte": "facebook",
@@ -15,7 +15,7 @@
       "tipo": "Comune",
       "comune": "Acqui Terme",
       "attivi": 11,
-      "totale": 130,
+      "totale": 131,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 16,
+      "attivi": 15,
       "totale": 156,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 14,
+      "attivi": 13,
       "totale": 109,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -6260,8 +6260,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Garessio",
-      "attivi": 2,
-      "totale": 18,
+      "attivi": 3,
+      "totale": 19,
       "url": "https://comune.garessio.cn.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 696
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 18,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 54,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15539,7 +15539,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Vinovo",
-      "attivi": 3,
+      "attivi": 1,
       "totale": 11,
       "url": "https://comune.vinovo.to.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 1727
@@ -15638,7 +15638,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voghera",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 16,
       "url": "https://comune.voghera.pv.it/it/events",
       "numero": 1738
