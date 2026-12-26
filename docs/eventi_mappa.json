@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-25T18:21:31",
+  "generato_il": "2026-12-26T09:04:03",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -800,25 +800,6 @@
       "quarantena": false
     },
     {
-      "id": "c4feafe0fcb8",
-      "titolo": "44^ Rappresentazione presepe vivente",
-      "descrizione": "Nella notte del 24 dicembre a partire dalle ore 22,00, nelle vie del paese vecchio di Cessole, illuminato solamente da torce, si terrà la 44^ rappresentazione del presepe vivente",
-      "comune": "Cessole",
-      "lat": 44.648944,
-      "lon": 8.24364,
-      "km": 19.6,
-      "minuti": 30.0,
-      "data_inizio": "2026-12-02",
-      "data_fine": "2026-12-25",
-      "tipologia": "altro",
-      "url": "https://comune.cessole.at.it/Dettaglionews?IDNews=116261",
-      "url_approfondimento": "",
-      "fonti": "comune-cessole",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
       "id": "ccf9be1e0af1",
       "titolo": "Natale Insieme 2026",
       "descrizione": "Anche quest’anno Sannazzaro de’ Burgondi si prepara a vivere la magia del Natale con un ricco programma di iniziative, appuntamenti ed eventi pensati per coinvolgere tutta la cittadinanza.<br>L’Amministrazione Comunale, insieme alle Associazioni del territorio e ai commercianti, ha lavorato con entusiasmo e spirito di collaborazione per dare vita a un calendario di proposte culturali, ricreative e",
@@ -1156,44 +1137,6 @@
       "url": "https://turismo.comuneacqui.it/event/dolce-natale-ad-acqui-terme-8/",
       "url_approfondimento": "",
       "fonti": "comune-acqui-terme-turismo",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
-      "id": "f3a1902d2d85",
-      "titolo": "Andy Warhol: dal Sacro al Profano attraverso le foto dello Studio 54 di Allan Tannenbaum",
-      "descrizione": "",
-      "comune": "Castagnole delle Lanze",
-      "lat": 44.75114,
-      "lon": 8.150245,
-      "km": 8.7,
-      "minuti": 14.0,
-      "data_inizio": "2026-12-25",
-      "data_fine": "2026-12-25",
-      "tipologia": "mostra",
-      "url": "",
-      "url_approfondimento": "",
-      "fonti": "comune-castagnole-delle-lanze",
-      "data_post": "",
-      "ora_post": "",
-      "quarantena": false
-    },
-    {
-      "id": "c409cfb6078a",
-      "titolo": "Egitto. Sulle tracce degli dèi",
-      "descrizione": "",
-      "comune": "Bra",
-      "lat": 44.697678,
-      "lon": 7.854271,
-      "km": 41.0,
-      "minuti": 49.0,
-      "data_inizio": "2026-12-25",
-      "data_fine": "2026-12-25",
-      "tipologia": "mostra",
-      "url": "",
-      "url_approfondimento": "",
-      "fonti": "comune-bra",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
