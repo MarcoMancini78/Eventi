@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-26T13:28:57",
+  "generato_il": "2026-12-26T18:11:20",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -2600,6 +2600,25 @@
       "url": "https://comune.fossano.cn.it/eventi/giochi-in-scatola-copy/",
       "url_approfondimento": "",
       "fonti": "comune-fossano",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
+      "id": "62795a08659a",
+      "titolo": "Bus della Neve 2026/2027",
+      "descrizione": "Da Acqui Terme e Nizza Monferrato verso le principali località sciistiche Torna il Bus della Neve, iniziativa organizzata dallo Ski Club Acqui Terme A.S.D., con ... ",
+      "comune": "Acqui Terme",
+      "lat": 44.675145,
+      "lon": 8.467546,
+      "km": 29.6,
+      "minuti": 40.0,
+      "data_inizio": "2027-01-09",
+      "data_fine": "2027-01-09",
+      "tipologia": "altro",
+      "url": "https://turismo.comuneacqui.it/event/bus-della-neve-2026-2027/2027-01-09/",
+      "url_approfondimento": "",
+      "fonti": "comune-acqui-terme-turismo",
       "data_post": "",
       "ora_post": "",
       "quarantena": false
