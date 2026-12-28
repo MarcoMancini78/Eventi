@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-27T07:23:01",
+  "generato_il": "2026-12-28T07:51:30",
   "fonti": [
     {
       "fonte": "facebook",
@@ -14,8 +14,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Acqui Terme",
-      "attivi": 12,
-      "totale": 135,
+      "attivi": 11,
+      "totale": 136,
       "url": "https://turismo.comuneacqui.it/events/",
       "numero": 2
     },
@@ -626,8 +626,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 13,
-      "totale": 159,
+      "attivi": 11,
+      "totale": 160,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
     },
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 11,
+      "attivi": 10,
       "totale": 109,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -2984,7 +2984,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casalino",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 9,
       "url": "https://comune.casalino.no.it/it-it/vivere-il-comune/eventi",
       "numero": 332
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 40,
+      "attivi": 39,
       "totale": 80,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -3902,7 +3902,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castiglione Torinese",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 45,
       "url": "https://comune.castiglionetorinese.to.it/Eventi",
       "numero": 434
@@ -6323,8 +6323,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 4,
-      "totale": 29,
+      "attivi": 5,
+      "totale": 30,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
     },
@@ -9447,7 +9447,7 @@
       "tipo": "Comune",
       "comune": "Nichelino",
       "attivi": 7,
-      "totale": 27,
+      "totale": 28,
       "url": "https://comune.nichelino.to.it/vivere-il-comune/eventi/",
       "numero": 1050
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 19,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 54,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15422,8 +15422,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villarbasse",
-      "attivi": 5,
-      "totale": 5,
+      "attivi": 6,
+      "totale": 6,
       "url": "https://comune.villarbasse.to.it/Eventi",
       "numero": 1714
     },
