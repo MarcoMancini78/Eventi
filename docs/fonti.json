@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-29T13:31:22",
+  "generato_il": "2026-12-29T21:37:28",
   "fonti": [
     {
       "fonte": "facebook",
@@ -2669,8 +2669,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Carignano",
-      "attivi": 0,
-      "totale": 51,
+      "attivi": 1,
+      "totale": 52,
       "url": "https://comune.carignano.to.it/Eventi",
       "numero": 297
     },
@@ -2903,8 +2903,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Casale Monferrato",
-      "attivi": 3,
-      "totale": 46,
+      "attivi": 4,
+      "totale": 47,
       "url": "https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/",
       "numero": 323
     },
@@ -12452,8 +12452,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Benigno Canavese",
-      "attivi": 2,
-      "totale": 12,
+      "attivi": 3,
+      "totale": 13,
       "url": "https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/",
       "numero": 1384
     },
@@ -14585,8 +14585,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valenza",
-      "attivi": 4,
-      "totale": 33,
+      "attivi": 5,
+      "totale": 34,
       "url": "https://comune.valenza.al.it/it-it/vivere-il-comune/eventi",
       "numero": 1621
     },
@@ -15422,8 +15422,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villarbasse",
-      "attivi": 6,
-      "totale": 6,
+      "attivi": 32,
+      "totale": 32,
       "url": "https://comune.villarbasse.to.it/Eventi",
       "numero": 1714
     },
