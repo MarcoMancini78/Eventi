@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-29T21:50:31",
+  "generato_il": "2026-12-30T09:17:38",
   "fonti": [
     {
       "fonte": "facebook",
@@ -86,7 +86,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 7,
+      "attivi": 5,
       "totale": 103,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
@@ -248,7 +248,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 6,
+      "attivi": 5,
       "totale": 71,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 10,
+      "attivi": 9,
       "totale": 163,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -4622,8 +4622,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Chivasso",
-      "attivi": 2,
-      "totale": 56,
+      "attivi": 3,
+      "totale": 57,
       "url": "https://www.comune.chivasso.to.it/it/events",
       "numero": 514
     },
@@ -12857,8 +12857,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Sangano",
-      "attivi": 0,
-      "totale": 0,
+      "attivi": 1,
+      "totale": 1,
       "url": "https://comune.sangano.to.it/",
       "numero": 1429
     },
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 19,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 57,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15638,8 +15638,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voghera",
-      "attivi": 0,
-      "totale": 16,
+      "attivi": 1,
+      "totale": 17,
       "url": "https://comune.voghera.pv.it/it/events",
       "numero": 1738
     },
@@ -15683,7 +15683,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Voltaggio",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 11,
       "url": "https://comune.voltaggio.al.it/vivere-il-comune/eventi/",
       "numero": 1743
