@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-30T09:28:29",
+  "generato_il": "2026-12-30T13:13:52",
   "eventi": [
     {
       "id": "71fd691545d5",
@@ -1598,6 +1598,25 @@
       "quarantena": false
     },
     {
+      "id": "a7d82cd159e0",
+      "titolo": "Insieme per La Musica - Gospeling 2026",
+      "descrizione": "",
+      "comune": "Varazze",
+      "lat": 44.3593,
+      "lon": 8.575327,
+      "km": 78.7,
+      "minuti": 87.0,
+      "data_inizio": "2027-01-02",
+      "data_fine": "2027-01-02",
+      "tipologia": "altro",
+      "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi/INSIEME-PER-LA-MUSICA-GOSPELING-20262",
+      "url_approfondimento": "",
+      "fonti": "comune-varazze",
+      "data_post": "",
+      "ora_post": "",
+      "quarantena": false
+    },
+    {
       "id": "1bba5a627fb9",
       "titolo": "Andy Warhol: dal Sacro al Profano attraverso le foto dello Studio 54 di Allan Tannenbaum",
       "descrizione": "",
@@ -2531,7 +2550,7 @@
     {
       "id": "dcea85d35e25",
       "titolo": "Fondazione Aurora – “VERSO LE STELLE AD ASTRA PER AMOREM”",
-      "descrizione": "Concerto Coro Conservatorio Alessandria Questo contenuto è disponibile in:",
+      "descrizione": "Concerto del Coro Conservatorio Alessandria – “Verso le Stelle – ad Astra per Amorem”.   Alle ore 18.00 Chiesa di San Francesco. INGRESSO LIBERO.  Questo contenuto ... ",
       "comune": "Acqui Terme",
       "lat": 44.675145,
       "lon": 8.467546,
