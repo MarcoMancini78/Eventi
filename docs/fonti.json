@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-30T18:26:00",
+  "generato_il": "2026-12-31T09:44:30",
   "fonti": [
     {
       "fonte": "facebook",
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 9,
+      "attivi": 8,
       "totale": 163,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1634,7 +1634,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 10,
+      "attivi": 9,
       "totale": 109,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
@@ -4622,7 +4622,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Chivasso",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 57,
       "url": "https://www.comune.chivasso.to.it/it/events",
       "numero": 514
@@ -10535,7 +10535,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Pino Torinese",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 35,
       "url": "https://comune.pinotorinese.to.it/vivere-il-comune/",
       "numero": 1171
@@ -14685,7 +14685,7 @@
       "tipo": "Comune",
       "comune": "Varazze",
       "attivi": 5,
-      "totale": 58,
+      "totale": 59,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
     },
