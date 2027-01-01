@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-31T18:22:44",
+  "generato_il": "2027-01-01T13:19:09",
   "fonti": [
     {
       "fonte": "facebook",
@@ -248,7 +248,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alpignano",
-      "attivi": 5,
+      "attivi": 3,
       "totale": 71,
       "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 28
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 8,
+      "attivi": 7,
       "totale": 163,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1238,7 +1238,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bergolo",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 4,
       "url": "https://comune.bergolo.cn.it/Eventi",
       "numero": 138
@@ -5369,7 +5369,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 7,
+      "attivi": 6,
       "totale": 33,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
@@ -5585,7 +5585,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Druento",
-      "attivi": 2,
+      "attivi": 0,
       "totale": 61,
       "url": "https://comune.druento.to.it/Eventi",
       "numero": 621
@@ -5639,7 +5639,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Envie",
-      "attivi": 3,
+      "attivi": 2,
       "totale": 22,
       "url": "https://www.comune.envie.cn.it/",
       "numero": 627
@@ -6323,7 +6323,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Gavi",
-      "attivi": 4,
+      "attivi": 2,
       "totale": 30,
       "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
       "numero": 703
@@ -11300,7 +11300,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Reano",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 13,
       "url": "https://comune.reano.to.it/it-it/vivere-il-comune/eventi",
       "numero": 1256
@@ -12452,7 +12452,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Benigno Canavese",
-      "attivi": 3,
+      "attivi": 1,
       "totale": 13,
       "url": "https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/",
       "numero": 1384
@@ -13865,7 +13865,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Tarantasca",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 67,
       "url": "https://comune.tarantasca.cn.it/Eventi",
       "numero": 1541
@@ -14648,7 +14648,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Valle Lomellina",
-      "attivi": 1,
+      "attivi": 0,
       "totale": 8,
       "url": "https://comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi",
       "numero": 1628
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 5,
+      "attivi": 4,
       "totale": 59,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15422,7 +15422,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villarbasse",
-      "attivi": 37,
+      "attivi": 36,
       "totale": 37,
       "url": "https://comune.villarbasse.to.it/Eventi",
       "numero": 1714

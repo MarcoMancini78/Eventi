@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-31T18:22:44",
+  "generato_il": "2027-01-01T13:19:09",
   "comuni": [
     {
       "istat": "005015",
@@ -11,7 +11,7 @@
         "url": "https://comune.calosso.at.it/Eventi",
         "attivi": 0,
         "totale": 29,
-        "ultimo_aggiornamento": "2026-12-31T18:00:20.820330"
+        "ultimo_aggiornamento": "2027-01-01T13:15:46.630154"
       },
       "facebook_comune": {
         "url": "https://www.facebook.com/comune.calosso",
@@ -55,7 +55,7 @@
         "url": "https://comune.santostefanobelbo.cn.it/Eventi",
         "attivi": 0,
         "totale": 0,
-        "ultimo_aggiornamento": "2026-12-31T18:00:20.261401"
+        "ultimo_aggiornamento": "2027-01-01T09:13:16.741731"
       },
       "facebook_comune": {
         "url": "",
@@ -99,7 +99,7 @@
         "url": "https://comune.moasca.at.it/Eventi",
         "attivi": 0,
         "totale": 0,
-        "ultimo_aggiornamento": "2026-12-31T18:00:20.571890"
+        "ultimo_aggiornamento": "2027-01-01T09:13:16.773387"
       },
       "facebook_comune": {
         "url": "",
@@ -143,7 +143,7 @@
         "url": "https://comune.castiglionetinella.cn.it/vivere/eventi/",
         "attivi": 0,
         "totale": 0,
-        "ultimo_aggiornamento": "2026-12-31T18:00:23.725635"
+        "ultimo_aggiornamento": "2027-01-01T13:15:54.880037"
       },
       "facebook_comune": {
         "url": "https://www.facebook.com/ComuneDiCastiglioneTinella",
@@ -187,7 +187,7 @@
         "url": "https://comune.canelli.at.it/it/events",
         "attivi": 1,
         "totale": 5,
-        "ultimo_aggiornamento": "2026-12-31T18:00:37.905382"
+        "ultimo_aggiornamento": "2027-01-01T13:18:31.659128"
       },
       "facebook_comune": {
         "url": "https://www.facebook.com/cittadicanelli",
@@ -248,7 +248,7 @@
         "url": "https://www.comune.costigliole.at.it/",
         "attivi": 0,
         "totale": 3,
-        "ultimo_aggiornamento": "2026-12-31T18:00:27.861180"
+        "ultimo_aggiornamento": "2027-01-01T13:16:06.926751"
       },
       "facebook_comune": {
         "url": "",
@@ -292,7 +292,7 @@
         "url": "https://notfound.municipiumapp.it/",
         "attivi": 0,
         "totale": 0,
-        "ultimo_aggiornamento": "2026-12-31T18:00:23.244697"
+        "ultimo_aggiornamento": "2027-01-01T13:15:51.566882"
       },
       "facebook_comune": {
         "url": "",
@@ -336,7 +336,7 @@
         "url": "https://comune.castagnoledellelanze.at.it/it/events",
         "attivi": 39,
         "totale": 80,
-        "ultimo_aggiornamento": "2026-12-31T18:00:25.111967"
+        "ultimo_aggiornamento": "2027-01-01T13:16:01.175066"
       },
       "facebook_comune": {
         "url": "https://www.facebook.com/CastagnoleLanze",
@@ -5391,7 +5391,7 @@
       "minuti": 41.0,
       "sito_comune": {
         "url": "https://comune.bergolo.cn.it/Eventi",
-        "attivi": 1,
+        "attivi": 0,
         "totale": 4,
         "ultimo_aggiornamento": "2026-12-31T18:01:33.401497"
       },
@@ -16763,7 +16763,7 @@
       "minuti": 83.0,
       "sito_comune": {
         "url": "https://comune.gavi.al.it/it-it/vivere-il-comune/eventi/oggi",
-        "attivi": 4,
+        "attivi": 2,
         "totale": 30,
         "ultimo_aggiornamento": "2026-12-31T18:04:59.122913"
       },
@@ -21593,7 +21593,7 @@
       "minuti": 80.0,
       "sito_comune": {
         "url": "https://comune.tarantasca.cn.it/Eventi",
-        "attivi": 1,
+        "attivi": 0,
         "totale": 67,
         "ultimo_aggiornamento": "2026-12-31T18:06:22.239407"
       },
@@ -21637,7 +21637,7 @@
       "minuti": 87.0,
       "sito_comune": {
         "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
-        "attivi": 5,
+        "attivi": 4,
         "totale": 59,
         "ultimo_aggiornamento": "2026-12-31T18:07:09.320534"
       },
@@ -23618,7 +23618,7 @@
       "minuti": 84.0,
       "sito_comune": {
         "url": "https://www.comune.envie.cn.it/",
-        "attivi": 3,
+        "attivi": 2,
         "totale": 22,
         "ultimo_aggiornamento": "2026-12-31T18:06:55.558062"
       },
@@ -24560,7 +24560,7 @@
       "minuti": 96.0,
       "sito_comune": {
         "url": "https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/",
-        "attivi": 3,
+        "attivi": 1,
         "totale": 13,
         "ultimo_aggiornamento": "2026-12-31T18:07:41.666595"
       },
@@ -25493,7 +25493,7 @@
       "minuti": 80.0,
       "sito_comune": {
         "url": "https://comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi",
-        "attivi": 1,
+        "attivi": 0,
         "totale": 8,
         "ultimo_aggiornamento": "2026-12-31T18:06:20.913567"
       },
@@ -26127,7 +26127,7 @@
       "minuti": 80.0,
       "sito_comune": {
         "url": "https://comune.alpignano.to.it/it-it/vivere-il-comune/eventi",
-        "attivi": 5,
+        "attivi": 3,
         "totale": 71,
         "ultimo_aggiornamento": "2026-12-31T18:06:15.715516"
       },
@@ -26699,7 +26699,7 @@
       "minuti": 83.0,
       "sito_comune": {
         "url": "https://comune.villarbasse.to.it/Eventi",
-        "attivi": 37,
+        "attivi": 36,
         "totale": 37,
         "ultimo_aggiornamento": "2026-12-31T18:06:40.335571"
       },
@@ -28662,7 +28662,7 @@
       "minuti": 84.0,
       "sito_comune": {
         "url": "https://comune.druento.to.it/Eventi",
-        "attivi": 2,
+        "attivi": 0,
         "totale": 61,
         "ultimo_aggiornamento": "2026-12-31T18:06:44.764863"
       },
@@ -28847,7 +28847,7 @@
       "minuti": 88.0,
       "sito_comune": {
         "url": "https://comune.reano.to.it/it-it/vivere-il-comune/eventi",
-        "attivi": 1,
+        "attivi": 0,
         "totale": 13,
         "ultimo_aggiornamento": "2026-12-31T18:07:15.214900"
       },
@@ -29243,7 +29243,7 @@
       "minuti": 80.0,
       "sito_comune": {
         "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
-        "attivi": 7,
+        "attivi": 6,
         "totale": 33,
         "ultimo_aggiornamento": "2026-12-31T18:06:18.434423"
       },
