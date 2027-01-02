@@ -1,5 +1,5 @@
 {
-  "generato_il": "2027-01-01T13:19:09",
+  "generato_il": "2027-01-02T15:29:25",
   "fonti": [
     {
       "fonte": "facebook",
@@ -86,8 +86,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Alba",
-      "attivi": 5,
-      "totale": 103,
+      "attivi": 6,
+      "totale": 105,
       "url": "https://comune.alba.cn.it/it/news/",
       "numero": 10
     },
@@ -626,7 +626,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Avigliana",
-      "attivi": 7,
+      "attivi": 6,
       "totale": 163,
       "url": "https://turismoavigliana.it/calendario-eventi/",
       "numero": 70
@@ -1634,8 +1634,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Bra",
-      "attivi": 9,
-      "totale": 109,
+      "attivi": 12,
+      "totale": 113,
       "url": "https://www.comune.bra.cn.it/it/events",
       "numero": 182
     },
@@ -3335,7 +3335,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Castagnole delle Lanze",
-      "attivi": 39,
+      "attivi": 38,
       "totale": 80,
       "url": "https://comune.castagnoledellelanze.at.it/it/events",
       "numero": 371
@@ -5369,7 +5369,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Cuneo",
-      "attivi": 6,
+      "attivi": 4,
       "totale": 33,
       "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/",
       "numero": 597
@@ -8087,8 +8087,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Monale",
-      "attivi": 0,
-      "totale": 28,
+      "attivi": 1,
+      "totale": 29,
       "url": "https://comune.monale.at.it/Eventi",
       "numero": 899
     },
@@ -12722,7 +12722,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "San Raffaele Cimena",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 89,
       "url": "https://comune.sanraffaelecimena.to.it/Eventi",
       "numero": 1414
@@ -13730,7 +13730,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Spotorno",
-      "attivi": 2,
+      "attivi": 1,
       "totale": 19,
       "url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
       "numero": 1526
@@ -14684,7 +14684,7 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Varazze",
-      "attivi": 4,
+      "attivi": 2,
       "totale": 59,
       "url": "https://www.comune.varazze.sv.it/Vivere-il-comune/Eventi",
       "numero": 1632
@@ -15422,8 +15422,8 @@
       "fonte": "web",
       "tipo": "Comune",
       "comune": "Villarbasse",
-      "attivi": 36,
-      "totale": 37,
+      "attivi": 40,
+      "totale": 41,
       "url": "https://comune.villarbasse.to.it/Eventi",
       "numero": 1714
     },
